@@ -16,7 +16,7 @@ across a native mobile app, the web and Instagram.
 <a href="docs/00-overview/tech-stack.md">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/built-with-dark.svg">
-  <img alt="Languages and technologies used: Python, JavaScript, TypeScript, HTML, CSS, Kotlin, Swift, Objective-C; React Native, FastAPI, MongoDB, Redis, AWS Lambda, EventBridge, S3, CloudFront, FFmpeg, OpenCV, NudeNet, Playwright, Instagram Platform, OneSignal, Cloudflare, nginx, Docker, and more" src="assets/readme/built-with-light.svg" width="100%">
+  <img alt="Languages and technologies used: Python, JavaScript, TypeScript, HTML, CSS, Kotlin, Swift, Objective-C; React Native, FastAPI, MongoDB, Redis, AWS Lambda, EventBridge, S3, CloudFront, FFmpeg, OpenCV, NudeNet, Playwright, Instagram Platform, OneSignal, Cloudflare, NGINX, Docker, and more" src="assets/readme/built-with-light.svg" width="100%">
 </picture>
 </a>
 
