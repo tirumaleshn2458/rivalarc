@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2580 778" width="2580" height="778" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Operator → Sign in: Facebook publish login → Exchange for tokens → Tabs via URL hash</title><desc id="d">Diagram: Operator → Sign in: Facebook publish login → Exchange for tokens → Tabs via URL hash</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern></defs><rect width="2580" height="778" rx="16" fill="#0d1117"/><rect width="2580" height="778" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="2578.5" height="776.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M1230.0,86.0 V132.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1230.0,204.0 V250.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1230.0,322.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1230.0,440.0 V463.0 H145.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1230.0,440.0 V463.0 H455.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1230.0,440.0 V463.0 H765.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1230.0,440.0 V463.0 H1075.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1230.0,440.0 V463.0 H1385.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1230.0,440.0 V463.0 H1695.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1230.0,440.0 V463.0 H2005.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1230.0,440.0 V463.0 H2315.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M145.0,558.0 V581.0 H1230.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M455.0,558.0 V581.0 H1230.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M765.0,558.0 V581.0 H1230.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1075.0,558.0 V581.0 H1230.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1385.0,558.0 V581.0 H1230.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M1695.0,558.0 V581.0 H1230.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M2005.0,558.0 V581.0 H1230.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M2315.0,558.0 V581.0 H1230.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="1194.0" y="14.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(1216.0,36.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" /></g>
+<text x="1280.0" y="55.0" font-size="14.5" font-weight="650" fill="#e6edf3">Operator</text>
+<rect x="1194.0" y="132.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(1216.0,154.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+<text x="1280.0" y="164.5" font-size="14.5" font-weight="650" fill="#e6edf3">Sign in: Facebook</text>
+<text x="1280.0" y="181.5" font-size="14.5" font-weight="650" fill="#e6edf3">publish login</text>
+<rect x="1194.0" y="250.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(1216.0,272.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+<text x="1280.0" y="291.0" font-size="14.5" font-weight="650" fill="#e6edf3">Exchange for tokens</text>
+<rect x="1194.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(1216.0,390.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="1280.0" y="409.0" font-size="14.5" font-weight="650" fill="#e6edf3">Tabs via URL hash</text>
+<rect x="109.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(131.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="195.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">Entries</text>
+<rect x="419.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(441.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="505.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">Faceoffs</text>
+<rect x="729.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(751.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="815.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">Results</text>
+<rect x="1039.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(1061.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="1125.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">Leaderboard</text>
+<rect x="1349.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(1371.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" /></g>
+<text x="1435.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">Account</text>
+<rect x="1659.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(1681.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></g>
+<text x="1745.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">Alerts</text>
+<rect x="1969.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(1991.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" /></g>
+<text x="2055.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">Settings</text>
+<rect x="2279.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(2301.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="2365.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">Activity</text>
+<rect x="1194.0" y="604.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(1216.0,626.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" /></g>
+<text x="1280.0" y="645.0" font-size="14.5" font-weight="650" fill="#e6edf3">/admin/ig/* routes</text>
+<rect x="1179.0" y="217.0" width="102" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="1230.0" y="231.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Handoff code</text></svg>

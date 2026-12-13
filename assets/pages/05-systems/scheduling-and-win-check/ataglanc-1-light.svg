@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1274" width="1000" height="1274" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Live → Voting window opens → One-time schedule created → End time</title><desc id="d">Diagram: Live → Voting window opens → One-time schedule created → End time</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#59636e"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#c9d1d9"/></pattern></defs><rect width="1000" height="1274" rx="16" fill="#f6f8fa"/><rect width="1000" height="1274" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="1272.5" rx="15.5" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<path class="e" d="M198.5,104.0 H351.5" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M423.5,104.0 H576.5" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M648.5,104.0 H801.5" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="126.5" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(148.5,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="162.5" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Live</text>
+<rect x="126.5" y="216.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(148.5,238.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6l4 2" /></g>
+<text x="162.5" y="308.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Voting window opens</text>
+<rect x="126.5" y="364.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(148.5,386.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6l4 2" /></g>
+<text x="162.5" y="456.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">One-time schedule</text>
+<text x="162.5" y="473.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">created</text>
+<rect x="126.5" y="512.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(148.5,534.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="162.5" y="604.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Voting closes</text>
+<rect x="126.5" y="660.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(148.5,682.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="162.5" y="752.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Win check recounts</text>
+<text x="162.5" y="769.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">raw votes</text>
+<rect x="126.5" y="808.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(148.5,830.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="162.5" y="900.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Result stored</text>
+<rect x="126.5" y="956.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(148.5,978.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></g>
+<text x="162.5" y="1048.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Notifications sent</text>
+<rect x="126.5" y="1104.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(148.5,1126.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="162.5" y="1196.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Leaderboards pick</text>
+<text x="162.5" y="1213.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">it up</text>
+<rect x="351.5" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(373.5,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6l4 2" /></g>
+<text x="387.5" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">End time</text>
+<rect x="576.5" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(598.5,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6l4 2" /></g>
+<text x="612.5" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">End plus 10 minutes</text>
+<rect x="801.5" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(823.5,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="837.5" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">After</text></svg>

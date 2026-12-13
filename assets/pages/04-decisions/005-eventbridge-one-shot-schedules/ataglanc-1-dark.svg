@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 778" width="1000" height="778" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Face-off goes live → One-time schedule at end time plus delay → Win check Lambda → Result and notifications</title><desc id="d">Diagram: Face-off goes live → One-time schedule at end time plus delay → Win check Lambda → Result and notifications</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern><symbol id="ic-lambda" viewBox="0 0 256 256"><defs><linearGradient id="SVGeyciVcvH" x1="0%" x2="100%" y1="100%" y2="0%"><stop offset="0%" stop-color="#c8511b"/><stop offset="100%" stop-color="#f90"/></linearGradient></defs><path fill="url(#SVGeyciVcvH)" d="M0 0h256v256H0z"/><path fill="#fff" d="M89.624 211.2H49.89l43.945-91.853l19.912 40.992zm7.079-100.63a3.22 3.22 0 0 0-2.887-1.805h-.01a3.2 3.2 0 0 0-2.886 1.82L41.913 213.022a3.203 3.203 0 0 0 2.893 4.58l46.848-.001a3.21 3.21 0 0 0 2.9-1.83l25.65-54.08a3.18 3.18 0 0 0-.016-2.762zM207.985 211.2h-39.477L105.174 78.624a3.21 3.21 0 0 0-2.897-1.824h-25.83l.03-32h50.626l63.042 132.573a3.21 3.21 0 0 0 2.897 1.827h14.943zm3.208-38.4h-16.121L132.03 40.227a3.21 3.21 0 0 0-2.9-1.827H73.273a3.206 3.206 0 0 0-3.208 3.197l-.035 38.4c0 .851.333 1.664.94 2.265c.6.602 1.414.938 2.267.938h27.017l63.337 132.576a3.2 3.2 0 0 0 2.893 1.824h44.709a3.203 3.203 0 0 0 3.207-3.2V176c0-1.766-1.434-3.2-3.207-3.2"/></symbol></defs><rect width="1000" height="778" rx="16" fill="#0d1117"/><rect width="1000" height="778" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="776.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M440.0,86.0 V109.0 H440.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,440.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,558.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,86.0 V132.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,204.0 V250.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,322.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="404.0" y="14.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,36.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="490.0" y="55.0" font-size="14.5" font-weight="650" fill="#e6edf3">Face-off goes live</text>
+<rect x="404.0" y="132.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,154.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="m16 9-5.5 5.5L8 12" /></g>
+<text x="490.0" y="173.0" font-size="14.5" font-weight="650" fill="#e6edf3">Verify schedule recorded</text>
+<rect x="404.0" y="250.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,272.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" /></g>
+<text x="490.0" y="282.5" font-size="14.5" font-weight="650" fill="#e6edf3">Sweep finds unscheduled</text>
+<text x="490.0" y="299.5" font-size="14.5" font-weight="650" fill="#e6edf3">live face-offs</text>
+<rect x="404.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,390.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6l4 2" /></g>
+<text x="490.0" y="400.5" font-size="14.5" font-weight="650" fill="#e6edf3">One-time schedule at end</text>
+<text x="490.0" y="417.5" font-size="14.5" font-weight="650" fill="#e6edf3">time plus delay</text>
+<rect x="404.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="416.0" y="498.0" width="48.0" height="48.0" rx="10" fill="#ffffff"/><use href="#ic-lambda" x="421.0" y="503.0" width="38.0" height="38.0"/>
+<text x="490.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">Win check Lambda</text>
+<rect x="404.0" y="604.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,626.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="490.0" y="645.0" font-size="14.5" font-weight="650" fill="#e6edf3">Result and notifications</text>
+<rect x="406.0" y="217.0" width="68" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="440.0" y="231.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Missing</text></svg>

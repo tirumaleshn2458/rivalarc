@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 682" width="1000" height="682" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Visitor → Home page: home + store links → rankings/: weekly + overall tabs → showcase/: top face-offs by categ</title><desc id="d">Diagram: Visitor → Home page: home + store links → rankings/: weekly + overall tabs → showcase/: top face-offs by categ</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#59636e"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#c9d1d9"/></pattern><symbol id="ic-lambda" viewBox="0 0 256 256"><defs><linearGradient id="SVGeyciVcvH" x1="0%" x2="100%" y1="100%" y2="0%"><stop offset="0%" stop-color="#c8511b"/><stop offset="100%" stop-color="#f90"/></linearGradient></defs><path fill="url(#SVGeyciVcvH)" d="M0 0h256v256H0z"/><path fill="#fff" d="M89.624 211.2H49.89l43.945-91.853l19.912 40.992zm7.079-100.63a3.22 3.22 0 0 0-2.887-1.805h-.01a3.2 3.2 0 0 0-2.886 1.82L41.913 213.022a3.203 3.203 0 0 0 2.893 4.58l46.848-.001a3.21 3.21 0 0 0 2.9-1.83l25.65-54.08a3.18 3.18 0 0 0-.016-2.762zM207.985 211.2h-39.477L105.174 78.624a3.21 3.21 0 0 0-2.897-1.824h-25.83l.03-32h50.626l63.042 132.573a3.21 3.21 0 0 0 2.897 1.827h14.943zm3.208-38.4h-16.121L132.03 40.227a3.21 3.21 0 0 0-2.9-1.827H73.273a3.206 3.206 0 0 0-3.208 3.197l-.035 38.4c0 .851.333 1.664.94 2.265c.6.602 1.414.938 2.267.938h27.017l63.337 132.576a3.2 3.2 0 0 0 2.893 1.824h44.709a3.203 3.203 0 0 0 3.207-3.2V176c0-1.766-1.434-3.2-3.207-3.2"/></symbol></defs><rect width="1000" height="682" rx="16" fill="#f6f8fa"/><rect width="1000" height="682" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="680.5" rx="15.5" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<path class="e" d="M286.0,252.0 H375.0 V104.0 H464.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M286.0,252.0 H464.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M286.0,252.0 H375.0 V400.0 H464.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M286.0,252.0 H375.0 V548.0 H464.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,252.0 H625.0 V202.66666666666669 H714.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,252.0 H625.0 V350.6666666666667 H714.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,400.0 H625.0 V498.6666666666667 H714.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M286.0,400.0 H312.0 V202.66666666666669 H714.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M286.0,400.0 H312.0 V350.6666666666667 H714.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="214.0" y="216.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(236.0,238.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="250.0" y="308.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Visitor</text>
+<rect x="214.0" y="364.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<use href="#ic-lambda" x="231.0" y="381.0" width="38.0" height="38.0"/>
+<text x="250.0" y="456.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Tournament Lambda</text>
+<rect x="464.0" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(486.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" /></g>
+<text x="500.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Home page: home +</text>
+<text x="500.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">store links</text>
+<rect x="464.0" y="216.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(486.0,238.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="500.0" y="308.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">rankings/: weekly +</text>
+<text x="500.0" y="325.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">overall tabs</text>
+<rect x="464.0" y="364.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(486.0,386.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="500.0" y="456.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">showcase/: top</text>
+<text x="500.0" y="473.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">face-offs by</text>
+<text x="500.0" y="490.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">category</text>
+<rect x="464.0" y="512.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(486.0,534.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="500.0" y="604.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">About, contact,</text>
+<text x="500.0" y="621.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">privacy, terms,</text>
+<text x="500.0" y="638.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">community…</text>
+<rect x="714.0" y="166.66666666666669" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(736.0,188.66666666666669) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="750.0" y="258.6666666666667" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Weekly leaderboard</text>
+<rect x="714.0" y="314.6666666666667" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(736.0,336.6666666666667) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="750.0" y="406.6666666666667" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Overall rankings</text>
+<rect x="714.0" y="462.6666666666667" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(736.0,484.6666666666667) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="750.0" y="554.6666666666667" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Top faceoffs</text>
+<rect x="642.0" y="192.66666666666669" width="55" height="20" rx="10" fill="#ffffff" stroke="#d1d9e0"/><text x="669.5" y="206.66666666666669" text-anchor="middle" font-size="11" font-weight="600" fill="#59636e">Fetch</text>
+<rect x="642.0" y="340.6666666666667" width="55" height="20" rx="10" fill="#ffffff" stroke="#d1d9e0"/><text x="669.5" y="354.6666666666667" text-anchor="middle" font-size="11" font-weight="600" fill="#59636e">Fetch</text>
+<rect x="642.0" y="488.6666666666667" width="55" height="20" rx="10" fill="#ffffff" stroke="#d1d9e0"/><text x="669.5" y="502.6666666666667" text-anchor="middle" font-size="11" font-weight="600" fill="#59636e">Fetch</text>
+<rect x="462.0" y="192.66666666666669" width="102" height="20" rx="10" fill="#ffffff" stroke="#d1d9e0"/><text x="513.0" y="206.66666666666669" text-anchor="middle" font-size="11" font-weight="600" fill="#59636e">Commits JSON</text>
+<rect x="462.0" y="340.6666666666667" width="102" height="20" rx="10" fill="#ffffff" stroke="#d1d9e0"/><text x="513.0" y="354.6666666666667" text-anchor="middle" font-size="11" font-weight="600" fill="#59636e">Commits JSON</text></svg>

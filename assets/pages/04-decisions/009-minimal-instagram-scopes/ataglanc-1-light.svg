@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 558" width="1000" height="558" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Creator login: basic profile and media → Identity and post selection → Host account permissions → Receive entr</title><desc id="d">Diagram: Creator login: basic profile and media → Identity and post selection → Host account permissions → Receive entr</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#59636e"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#c9d1d9"/></pattern></defs><rect width="1000" height="558" rx="16" fill="#f6f8fa"/><rect width="1000" height="558" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="556.5" rx="15.5" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<path class="e" d="M411.0,178.0 H500.0 V128.66666666666666 H589.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M411.0,326.0 H500.0 V276.6666666666667 H589.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M411.0,326.0 H500.0 V424.6666666666667 H589.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="339.0" y="142.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(361.0,164.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" /></g>
+<text x="375.0" y="234.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Creator login:</text>
+<text x="375.0" y="251.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">basic profile and</text>
+<text x="375.0" y="268.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">media</text>
+<rect x="339.0" y="290.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(361.0,312.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" /></g>
+<text x="375.0" y="382.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Host account</text>
+<text x="375.0" y="399.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">permissions</text>
+<rect x="589.0" y="92.66666666666666" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(611.0,114.66666666666666) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />
+  <path d="M20.7 3.3 9.34 14.66" /></g>
+<text x="625.0" y="184.66666666666666" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Identity and post</text>
+<text x="625.0" y="201.66666666666666" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">selection</text>
+<rect x="589.0" y="240.66666666666669" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(611.0,262.6666666666667) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="625.0" y="332.6666666666667" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Receive entries by</text>
+<text x="625.0" y="349.6666666666667" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">DM</text>
+<rect x="589.0" y="388.6666666666667" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(611.0,410.6666666666667) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />
+  <path d="M20.7 3.3 9.34 14.66" /></g>
+<text x="625.0" y="480.6666666666667" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Publish carousels</text>
+<text x="625.0" y="497.6666666666667" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">and results</text></svg>

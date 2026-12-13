@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1014" width="1000" height="1014" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Submit entry → Account connected and not blocked? → Not entitled / submission blocked → Entry window open?</title><desc id="d">Diagram: Submit entry → Account connected and not blocked? → Not entitled / submission blocked → Entry window open?</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern></defs><rect width="1000" height="1014" rx="16" fill="#0d1117"/><rect width="1000" height="1014" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="1012.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M440.0,86.0 V132.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,204.0 V227.0 H285.0 V250.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,204.0 V227.0 H595.0 V250.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,322.0 V345.0 H285.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,322.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,440.0 V463.0 H285.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,440.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,558.0 V581.0 H285.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,558.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,676.0 V699.0 H285.0 V722.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,676.0 V722.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,794.0 V817.0 H440.0 V840.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="404.0" y="14.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,36.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="490.0" y="55.0" font-size="14.5" font-weight="650" fill="#e6edf3">Submit entry</text>
+<rect x="404.0" y="132.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(426.0,154.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="490.0" y="164.5" font-size="14.5" font-weight="650" fill="#e6edf3">Account connected and</text>
+<text x="490.0" y="181.5" font-size="14.5" font-weight="650" fill="#e6edf3">not blocked?</text>
+<rect x="249.0" y="250.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,272.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+  <path d="M12 9v4" />
+  <path d="M12 17h.01" /></g>
+<text x="335.0" y="282.5" font-size="14.5" font-weight="650" fill="#e6edf3">Not entitled /</text>
+<text x="335.0" y="299.5" font-size="14.5" font-weight="650" fill="#e6edf3">submission blocked</text>
+<rect x="559.0" y="250.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(581.0,272.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="645.0" y="291.0" font-size="14.5" font-weight="650" fill="#e6edf3">Entry window open?</text>
+<rect x="249.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,390.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="335.0" y="409.0" font-size="14.5" font-weight="650" fill="#e6edf3">Entries closed</text>
+<rect x="559.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(581.0,390.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="645.0" y="400.5" font-size="14.5" font-weight="650" fill="#e6edf3">Consent true, category</text>
+<text x="645.0" y="417.5" font-size="14.5" font-weight="650" fill="#e6edf3">valid, media id present?</text>
+<rect x="249.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="335.0" y="518.5" font-size="14.5" font-weight="650" fill="#e6edf3">Consent required /</text>
+<text x="335.0" y="535.5" font-size="14.5" font-weight="650" fill="#e6edf3">invalid entry</text>
+<rect x="559.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(581.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="645.0" y="510.0" font-size="14.5" font-weight="650" fill="#e6edf3">Category active, one</text>
+<text x="645.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">entry per week, media</text>
+<text x="645.0" y="544.0" font-size="14.5" font-weight="650" fill="#e6edf3">unused, category free?</text>
+<rect x="249.0" y="604.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,626.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="335.0" y="636.5" font-size="14.5" font-weight="650" fill="#e6edf3">Category inactive, week</text>
+<text x="335.0" y="653.5" font-size="14.5" font-weight="650" fill="#e6edf3">or category already used</text>
+<rect x="559.0" y="604.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(581.0,626.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />
+  <path d="M20.7 3.3 9.34 14.66" /></g>
+<text x="645.0" y="636.5" font-size="14.5" font-weight="650" fill="#e6edf3">Refresh the post from</text>
+<text x="645.0" y="653.5" font-size="14.5" font-weight="650" fill="#e6edf3">Instagram</text>
+<rect x="249.0" y="722.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,744.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+  <path d="M12 9v4" />
+  <path d="M12 17h.01" /></g>
+<text x="335.0" y="754.5" font-size="14.5" font-weight="650" fill="#e6edf3">Reconnect needed or</text>
+<text x="335.0" y="771.5" font-size="14.5" font-weight="650" fill="#e6edf3">provider error</text>
+<rect x="559.0" y="722.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(581.0,744.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+  <path d="m15 5 4 4" /></g>
+<text x="645.0" y="763.0" font-size="14.5" font-weight="650" fill="#e6edf3">Insert pending entry</text>
+<rect x="404.0" y="840.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,862.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="490.0" y="881.0" font-size="14.5" font-weight="650" fill="#e6edf3">Entry returned</text>
+<rect x="345.0" y="217.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="362.5" y="231.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="496.5" y="217.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="517.5" y="231.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text>
+<rect x="422.5" y="335.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="440.0" y="349.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="574.0" y="335.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="595.0" y="349.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text>
+<rect x="422.5" y="453.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="440.0" y="467.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="574.0" y="453.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="595.0" y="467.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text>
+<rect x="422.5" y="571.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="440.0" y="585.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="574.0" y="571.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="595.0" y="585.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text>
+<rect x="412.5" y="689.0" width="55" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="440.0" y="703.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Fails</text>
+<rect x="577.5" y="689.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="595.0" y="703.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Ok</text></svg>

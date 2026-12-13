@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1274" width="1000" height="1274" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Client → Rate limiter → JWT check: signature, revocation, device session → Route group</title><desc id="d">Diagram: Client → Rate limiter → JWT check: signature, revocation, device session → Route group</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#59636e"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#c9d1d9"/></pattern><symbol id="ic-instagram" viewBox="0 0 256 256"><path fill="#0a0a08" d="M128 23.064c34.177 0 38.225.13 51.722.745c12.48.57 19.258 2.655 23.769 4.408c5.974 2.322 10.238 5.096 14.717 9.575s7.253 8.743 9.575 14.717c1.753 4.511 3.838 11.289 4.408 23.768c.615 13.498.745 17.546.745 51.723s-.13 38.226-.745 51.723c-.57 12.48-2.655 19.257-4.408 23.768c-2.322 5.974-5.096 10.239-9.575 14.718s-8.743 7.253-14.717 9.574c-4.511 1.753-11.289 3.839-23.769 4.408c-13.495.616-17.543.746-51.722.746s-38.228-.13-51.723-.746c-12.48-.57-19.257-2.655-23.768-4.408c-5.974-2.321-10.239-5.095-14.718-9.574c-4.479-4.48-7.253-8.744-9.574-14.718c-1.753-4.51-3.839-11.288-4.408-23.768c-.616-13.497-.746-17.545-.746-51.723s.13-38.225.746-51.722c.57-12.48 2.655-19.258 4.408-23.769c2.321-5.974 5.095-10.238 9.574-14.717c4.48-4.48 8.744-7.253 14.718-9.575c4.51-1.753 11.288-3.838 23.768-4.408c13.497-.615 17.545-.745 51.723-.745M128 0C93.237 0 88.878.147 75.226.77c-13.625.622-22.93 2.786-31.071 5.95c-8.418 3.271-15.556 7.648-22.672 14.764S9.991 35.738 6.72 44.155C3.555 52.297 1.392 61.602.77 75.226C.147 88.878 0 93.237 0 128s.147 39.122.77 52.774c.622 13.625 2.785 22.93 5.95 31.071c3.27 8.417 7.647 15.556 14.763 22.672s14.254 11.492 22.672 14.763c8.142 3.165 17.446 5.328 31.07 5.95c13.653.623 18.012.77 52.775.77s39.122-.147 52.774-.77c13.624-.622 22.929-2.785 31.07-5.95c8.418-3.27 15.556-7.647 22.672-14.763s11.493-14.254 14.764-22.672c3.164-8.142 5.328-17.446 5.95-31.07c.623-13.653.77-18.012.77-52.775s-.147-39.122-.77-52.774c-.622-13.624-2.786-22.929-5.95-31.07c-3.271-8.418-7.648-15.556-14.764-22.672S220.262 9.99 211.845 6.72c-8.142-3.164-17.447-5.328-31.071-5.95C167.122.147 162.763 0 128 0m0 62.27c-36.302 0-65.73 29.43-65.73 65.73s29.428 65.73 65.73 65.73c36.301 0 65.73-29.428 65.73-65.73c0-36.301-29.429-65.73-65.73-65.73m0 108.397c-23.564 0-42.667-19.103-42.667-42.667S104.436 85.333 128 85.333s42.667 19.103 42.667 42.667s-19.103 42.667-42.667 42.667m83.686-110.994c0 8.484-6.876 15.36-15.36 15.36s-15.36-6.876-15.36-15.36s6.877-15.36 15.36-15.36s15.36 6.877 15.36 15.36"/></symbol><symbol id="ic-jwt" viewBox="0 0 256 257"><path fill="#fff" d="M147.386 69.071L147.129 0h-38.515l.257 69.071l19.257 26.448zm-38.515 118.371v69.328h38.515v-69.328l-19.258-26.447z"/><path fill="#00f2e6" d="m147.386 187.442l40.57 55.976l31.069-22.596l-40.57-55.975l-31.069-10.015zM108.871 69.071L68.044 13.095L36.975 35.691l40.57 55.976l31.326 10.014z"/><path fill="#00b9f1" d="M77.545 91.667L11.811 70.355L0 106.816l65.733 21.569l31.069-10.271zm81.653 46.732l19.257 26.448l65.734 21.311L256 149.697l-65.733-21.312z"/><path fill="#d63aff" d="M190.267 128.385L256 106.816l-11.811-36.461l-65.734 21.312l-19.257 26.447zm-124.534 0L0 149.697l11.811 36.461l65.734-21.311l19.257-26.448z"/><path fill="#fb015b" d="m77.545 164.847l-40.57 55.975l31.069 22.596l40.827-55.976v-32.61zm100.91-73.18l40.57-55.976l-31.069-22.596l-40.57 55.976v32.61z"/></symbol></defs><rect width="1000" height="1274" rx="16" fill="#f6f8fa"/><rect width="1000" height="1274" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="1272.5" rx="15.5" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<path class="e" d="M176.0,622.0 H284.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M356.0,622.0 H464.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,622.0 H644.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,622.0 H770.0 V104.0 H824.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,622.0 H770.0 V252.0 H824.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,622.0 H770.0 V400.0 H824.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,622.0 H770.0 V548.0 H824.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,622.0 H770.0 V696.0 H824.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,622.0 H770.0 V844.0 H824.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,622.0 H770.0 V992.0 H824.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,622.0 H770.0 V1140.0 H824.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="104.0" y="586.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(126.0,608.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="140.0" y="678.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Client</text>
+<rect x="284.0" y="586.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(306.0,608.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" /></g>
+<text x="320.0" y="678.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Rate limiter</text>
+<rect x="464.0" y="586.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<use href="#ic-jwt" x="481.0739299610895" y="603.0" width="37.85214007782101" height="38.0"/>
+<text x="500.0" y="678.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">JWT check:</text>
+<text x="500.0" y="695.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">signature,</text>
+<text x="500.0" y="712.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">revocation, device…</text>
+<rect x="644.0" y="586.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(666.0,608.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="680.0" y="678.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Route group</text>
+<rect x="824.0" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(846.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+<text x="860.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Auth and accounts</text>
+<rect x="824.0" y="216.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(846.0,238.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M7 3v18" />
+  <path d="M3 7.5h4" />
+  <path d="M3 12h18" />
+  <path d="M3 16.5h4" />
+  <path d="M17 3v18" />
+  <path d="M17 7.5h4" />
+  <path d="M17 16.5h4" /></g>
+<text x="860.0" y="308.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Face-offs and</text>
+<text x="860.0" y="325.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">uploads</text>
+<rect x="824.0" y="364.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(846.0,386.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 12 2 2 4-4" />
+  <path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5z" />
+  <path d="M22 19H2" /></g>
+<text x="860.0" y="456.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Votes</text>
+<rect x="824.0" y="512.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(846.0,534.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" /></g>
+<text x="860.0" y="604.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Users and follows</text>
+<rect x="824.0" y="660.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(846.0,682.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></g>
+<text x="860.0" y="752.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Notifications</text>
+<rect x="824.0" y="808.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(846.0,830.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="860.0" y="900.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Leaderboards</text>
+<rect x="824.0" y="956.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<use href="#ic-instagram" x="841.0" y="973.0" width="38.0" height="38.0"/>
+<text x="860.0" y="1048.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Instagram</text>
+<text x="860.0" y="1065.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">connections</text>
+<rect x="824.0" y="1104.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(846.0,1126.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m13 19 6-6" />
+  <path d="M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5" />
+  <path d="m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586" />
+  <path d="m16 16 4 4" />
+  <path d="m19 21 2-2" />
+  <path d="m5 14 4 4" />
+  <path d="m5 21-2-2" />
+  <path d="M7.5 16.5 4 20" /></g>
+<text x="860.0" y="1196.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Events and</text>
+<text x="860.0" y="1213.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">tournaments</text></svg>

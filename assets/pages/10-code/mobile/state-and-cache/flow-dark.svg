@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 778" width="1000" height="778" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Flow: QueryClient creates the shared → UploadJobsStore tracks in-flight face-off → NotificationStore holds the unread count → OneSignal initialises OneSignal …</title><desc id="d">Flow: QueryClient creates the shared → UploadJobsStore tracks in-flight face-off → NotificationStore holds the unread count → OneSignal initialises OneSignal …</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern><symbol id="ic-onesignal" viewBox="0 0 256 236"><path fill="#e44a49" d="M128.344 0C57.58 0 0 57.581 0 128.344c0 45.094 23.588 84.637 58.275 107.531l6.244-4.162c1.387-.694 3.469-2.082 4.856-2.775c2.081-.694 4.163-2.082 5.55-2.775c2.081-.694 4.163-1.388 6.244-2.775c1.387-.694 3.469-1.388 4.856-2.082c2.081-.693 4.856-1.387 6.938-2.081c2.08-.694 3.468-.694 5.55-1.387c2.08-.694 3.468-.694 5.55-1.388c2.08-.694 4.162-.694 6.243-.694s4.857-.693 6.938-.693V138.75h-6.938v-13.875h34.688v91.575c19.425 2.775 36.769 9.713 52.725 19.425c35.381-22.894 58.275-62.437 58.275-107.531C256.688 57.58 199.106 0 128.344 0M166.5 128.344c0-20.813-17.344-38.156-38.156-38.156c-20.813 0-38.156 17.343-38.156 38.156c0 14.569 8.325 27.75 20.812 33.994v7.63c-15.956-6.937-27.75-22.893-27.75-41.624c0-24.975 20.119-45.094 45.094-45.094s45.094 20.119 45.094 45.094c0 15.956-8.325 29.831-20.813 38.156v-8.325c8.325-7.631 13.875-18.037 13.875-29.831m-13.875 75.619v-7.632c28.444-9.712 48.563-36.768 48.563-68.681c0-39.544-32.607-72.15-72.844-72.15c-40.238 0-72.844 32.606-72.844 72.844c0 33.994 23.588 63.131 55.5 70.762v6.938c-35.381-7.631-62.437-39.544-62.437-77.7c0-44.4 35.38-79.781 79.78-79.781s79.782 35.38 79.782 79.78c0 35.382-23.587 65.907-55.5 75.62"/></symbol></defs><rect width="1000" height="778" rx="16" fill="#0d1117"/><rect width="1000" height="778" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="776.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M440.0,86.0 V132.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,204.0 V250.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,322.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,440.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,558.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="404.0" y="14.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,36.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></g>
+<circle cx="408.0" cy="18.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="22.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">1</text>
+<text x="490.0" y="46.5" font-size="14.5" font-weight="650" fill="#e6edf3">QueryClient creates the</text>
+<text x="490.0" y="63.5" font-size="14.5" font-weight="650" fill="#e6edf3">shared</text>
+<rect x="404.0" y="132.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,154.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M7 3v18" />
+  <path d="M3 7.5h4" />
+  <path d="M3 12h18" />
+  <path d="M3 16.5h4" />
+  <path d="M17 3v18" />
+  <path d="M17 7.5h4" />
+  <path d="M17 16.5h4" /></g>
+<circle cx="408.0" cy="136.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="140.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">2</text>
+<text x="490.0" y="164.5" font-size="14.5" font-weight="650" fill="#e6edf3">UploadJobsStore tracks</text>
+<text x="490.0" y="181.5" font-size="14.5" font-weight="650" fill="#e6edf3">in-flight face-off</text>
+<rect x="404.0" y="250.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,272.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></g>
+<circle cx="408.0" cy="254.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="258.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">3</text>
+<text x="490.0" y="282.5" font-size="14.5" font-weight="650" fill="#e6edf3">NotificationStore holds</text>
+<text x="490.0" y="299.5" font-size="14.5" font-weight="650" fill="#e6edf3">the unread count</text>
+<rect x="404.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="416.0" y="380.0" width="48.0" height="48.0" rx="10" fill="#ffffff"/><use href="#ic-onesignal" x="421.0" y="386.484375" width="38.0" height="35.03125"/>
+<circle cx="408.0" cy="372.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="376.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">4</text>
+<text x="490.0" y="400.5" font-size="14.5" font-weight="650" fill="#e6edf3">OneSignal initialises</text>
+<text x="490.0" y="417.5" font-size="14.5" font-weight="650" fill="#e6edf3">OneSignal</text>
+<rect x="404.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></g>
+<circle cx="408.0" cy="490.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="494.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">5</text>
+<text x="490.0" y="518.5" font-size="14.5" font-weight="650" fill="#e6edf3">ResetRuntimeCaches</text>
+<text x="490.0" y="535.5" font-size="14.5" font-weight="650" fill="#e6edf3">clears the Query cache</text>
+<rect x="404.0" y="604.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,626.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+  <line x1="6" x2="6.01" y1="6" y2="6" />
+  <line x1="6" x2="6.01" y1="18" y2="18" /></g>
+<circle cx="408.0" cy="608.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="612.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">6</text>
+<text x="490.0" y="636.5" font-size="14.5" font-weight="650" fill="#e6edf3">Main exports the API</text>
+<text x="490.0" y="653.5" font-size="14.5" font-weight="650" fill="#e6edf3">base endpoint</text></svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 778" width="1000" height="778" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Refresh token → Valid refresh type, has username and jti? → refresh-expired → Jti on blacklist?</title><desc id="d">Diagram: Refresh token → Valid refresh type, has username and jti? → refresh-expired → Jti on blacklist?</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern></defs><rect width="1000" height="778" rx="16" fill="#0d1117"/><rect width="1000" height="778" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="776.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M440.0,86.0 V132.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,204.0 V227.0 H285.0 V250.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,204.0 V227.0 H595.0 V250.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,322.0 V345.0 H285.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,322.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,440.0 V463.0 H285.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,440.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,558.0 V581.0 H285.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,558.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="404.0" y="14.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,36.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+<text x="490.0" y="55.0" font-size="14.5" font-weight="650" fill="#e6edf3">Refresh token</text>
+<rect x="404.0" y="132.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(426.0,154.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="490.0" y="164.5" font-size="14.5" font-weight="650" fill="#e6edf3">Valid refresh type, has</text>
+<text x="490.0" y="181.5" font-size="14.5" font-weight="650" fill="#e6edf3">username and jti?</text>
+<rect x="249.0" y="250.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,272.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6l4 2" /></g>
+<text x="335.0" y="291.0" font-size="14.5" font-weight="650" fill="#e6edf3">refresh-expired</text>
+<rect x="559.0" y="250.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(581.0,272.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="645.0" y="291.0" font-size="14.5" font-weight="650" fill="#e6edf3">Jti on blacklist?</text>
+<rect x="249.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,390.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="335.0" y="409.0" font-size="14.5" font-weight="650" fill="#e6edf3">refresh-revoked</text>
+<rect x="559.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(581.0,390.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="645.0" y="409.0" font-size="14.5" font-weight="650" fill="#e6edf3">Device session exists?</text>
+<rect x="249.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+<text x="335.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">session-missing</text>
+<rect x="559.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(581.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="645.0" y="518.5" font-size="14.5" font-weight="650" fill="#e6edf3">Session's stored jti</text>
+<text x="645.0" y="535.5" font-size="14.5" font-weight="650" fill="#e6edf3">equals this jti?</text>
+<rect x="249.0" y="604.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,626.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="335.0" y="645.0" font-size="14.5" font-weight="650" fill="#e6edf3">refresh-reused</text>
+<rect x="559.0" y="604.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(581.0,626.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+<text x="645.0" y="636.5" font-size="14.5" font-weight="650" fill="#e6edf3">Blacklist old jti, issue</text>
+<text x="645.0" y="653.5" font-size="14.5" font-weight="650" fill="#e6edf3">new pair, store new jti</text>
+<rect x="345.0" y="217.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="362.5" y="231.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="496.5" y="217.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="517.5" y="231.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text>
+<rect x="419.0" y="335.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="440.0" y="349.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text>
+<rect x="577.5" y="335.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="595.0" y="349.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="422.5" y="453.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="440.0" y="467.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="574.0" y="453.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="595.0" y="467.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text>
+<rect x="422.5" y="571.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="440.0" y="585.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="574.0" y="571.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="595.0" y="585.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text></svg>

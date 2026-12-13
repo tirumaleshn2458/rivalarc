@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 238" width="1000" height="238" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Flow: Limit defaults to 100 → Reads outbox rows whose event type → Replay push event or replay notification → Result of sent or duplicate counts as sent …</title><desc id="d">Flow: Limit defaults to 100 → Reads outbox rows whose event type → Replay push event or replay notification → Result of sent or duplicate counts as sent …</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern></defs><rect width="1000" height="238" rx="16" fill="#0d1117"/><rect width="1000" height="238" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="236.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M176.0,104.0 H284.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M356.0,104.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,104.0 H644.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,104.0 H824.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="104.0" y="68.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(126.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" /></g>
+<circle cx="108.0" cy="72.0" r="10.5" fill="#e6edf3"/>
+<text x="108.0" y="76.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">1</text>
+<text x="140.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Limit defaults to</text>
+<text x="140.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">100</text>
+<rect x="284.0" y="68.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(306.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12" />
+  <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11" /></g>
+<circle cx="288.0" cy="72.0" r="10.5" fill="#e6edf3"/>
+<text x="288.0" y="76.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">2</text>
+<text x="320.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Reads outbox rows</text>
+<text x="320.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">whose event type</text>
+<rect x="464.0" y="68.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(486.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></g>
+<circle cx="468.0" cy="72.0" r="10.5" fill="#e6edf3"/>
+<text x="468.0" y="76.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">3</text>
+<text x="500.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Replay push event</text>
+<text x="500.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">or replay</text>
+<text x="500.0" y="194.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">notification</text>
+<rect x="644.0" y="68.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(666.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<circle cx="648.0" cy="72.0" r="10.5" fill="#e6edf3"/>
+<text x="648.0" y="76.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">4</text>
+<text x="680.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Result of sent or</text>
+<text x="680.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">duplicate counts as</text>
+<text x="680.0" y="194.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">sent</text>
+<rect x="824.0" y="68.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(846.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<circle cx="828.0" cy="72.0" r="10.5" fill="#e6edf3"/>
+<text x="828.0" y="76.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">5</text>
+<text x="860.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Returns processed</text></svg>

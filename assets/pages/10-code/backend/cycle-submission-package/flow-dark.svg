@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 778" width="1000" height="778" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Flow: Window and access → Choose a category → Create an entry → Uniqueness. One entry per user …</title><desc id="d">Flow: Window and access → Choose a category → Create an entry → Uniqueness. One entry per user …</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern></defs><rect width="1000" height="778" rx="16" fill="#0d1117"/><rect width="1000" height="778" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="776.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M440.0,86.0 V132.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,204.0 V250.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,322.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,440.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,558.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="404.0" y="14.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,36.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6l4 2" /></g>
+<circle cx="408.0" cy="18.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="22.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">1</text>
+<text x="490.0" y="55.0" font-size="14.5" font-weight="650" fill="#e6edf3">Window and access</text>
+<rect x="404.0" y="132.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,154.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<circle cx="408.0" cy="136.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="140.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">2</text>
+<text x="490.0" y="173.0" font-size="14.5" font-weight="650" fill="#e6edf3">Choose a category</text>
+<rect x="404.0" y="250.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,272.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+  <path d="m15 5 4 4" /></g>
+<circle cx="408.0" cy="254.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="258.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">3</text>
+<text x="490.0" y="291.0" font-size="14.5" font-weight="650" fill="#e6edf3">Create an entry</text>
+<rect x="404.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,390.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" /></g>
+<circle cx="408.0" cy="372.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="376.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">4</text>
+<text x="490.0" y="400.5" font-size="14.5" font-weight="650" fill="#e6edf3">Uniqueness. One entry</text>
+<text x="490.0" y="417.5" font-size="14.5" font-weight="650" fill="#e6edf3">per user</text>
+<rect x="404.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" /></g>
+<circle cx="408.0" cy="490.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="494.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">5</text>
+<text x="490.0" y="518.5" font-size="14.5" font-weight="650" fill="#e6edf3">Review. Review mode is a</text>
+<text x="490.0" y="535.5" font-size="14.5" font-weight="650" fill="#e6edf3">setting .</text>
+<rect x="404.0" y="604.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,626.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 11v6" />
+  <path d="M14 11v6" />
+  <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
+  <path d="M3 6h18" />
+  <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" /></g>
+<circle cx="408.0" cy="608.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="612.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">6</text>
+<text x="490.0" y="636.5" font-size="14.5" font-weight="650" fill="#e6edf3">Delete. delete entry</text>
+<text x="490.0" y="653.5" font-size="14.5" font-weight="650" fill="#e6edf3">removes an owner's</text></svg>

@@ -1,0 +1,3120 @@
+{
+ "nodes": [
+  {
+   "id": "be:core/interactions",
+   "label": "Interactions (votes, comments, follows)",
+   "kind": "backend",
+   "detail": "23 route registrations"
+  },
+  {
+   "id": "be:core/instagram_publish",
+   "label": "Instagram publish and DM entry",
+   "kind": "backend",
+   "detail": "52 route registrations"
+  },
+  {
+   "id": "be:core/cycle-submission",
+   "label": "Cycle submission",
+   "kind": "backend",
+   "detail": "29 route registrations"
+  },
+  {
+   "id": "be:core/content",
+   "label": "Content and face-off feeds",
+   "kind": "backend",
+   "detail": "20 route registrations"
+  },
+  {
+   "id": "be:core/stories",
+   "label": "Stories",
+   "kind": "backend",
+   "detail": "7 route registrations"
+  },
+  {
+   "id": "be:core/services",
+   "label": "Core services (face-off creation, clans, tournaments)",
+   "kind": "backend",
+   "detail": "30 route registrations"
+  },
+  {
+   "id": "be:core/faceoffs",
+   "label": "Face-off creation",
+   "kind": "backend",
+   "detail": "6 route registrations"
+  },
+  {
+   "id": "be:auth",
+   "label": "Auth routes",
+   "kind": "backend",
+   "detail": "12 route registrations"
+  },
+  {
+   "id": "be:authentication",
+   "label": "Authentication (signup, login, OTP)",
+   "kind": "backend",
+   "detail": "31 route registrations"
+  },
+  {
+   "id": "be:base",
+   "label": "Base routes (profile, search, settings, leaderboard)",
+   "kind": "backend",
+   "detail": "57 route registrations"
+  },
+  {
+   "id": "be:events",
+   "label": "Events",
+   "kind": "backend",
+   "detail": "25 route registrations"
+  },
+  {
+   "id": "be:tracker",
+   "label": "Request logging and geo",
+   "kind": "backend",
+   "detail": "2 route registrations"
+  },
+  {
+   "id": "be:info",
+   "label": "Info",
+   "kind": "backend",
+   "detail": "3 route registrations"
+  },
+  {
+   "id": "be:main",
+   "label": "App bootstrap",
+   "kind": "backend",
+   "detail": "1 route registrations"
+  },
+  {
+   "id": "be:services",
+   "label": "Services (accounts, notifications, leaderboard)",
+   "kind": "backend",
+   "detail": "7 route registrations"
+  },
+  {
+   "id": "be:database",
+   "label": "Database layer",
+   "kind": "backend",
+   "detail": "internal package"
+  },
+  {
+   "id": "be:config",
+   "label": "Config",
+   "kind": "backend",
+   "detail": "internal package"
+  },
+  {
+   "id": "be:models",
+   "label": "Models",
+   "kind": "backend",
+   "detail": "internal package"
+  },
+  {
+   "id": "be:status",
+   "label": "Status",
+   "kind": "backend",
+   "detail": "internal package"
+  },
+  {
+   "id": "be:connections",
+   "label": "Connections",
+   "kind": "backend",
+   "detail": "internal package"
+  },
+  {
+   "id": "be:verifications",
+   "label": "Verifications",
+   "kind": "backend",
+   "detail": "internal package"
+  },
+  {
+   "id": "be:security",
+   "label": "Security",
+   "kind": "backend",
+   "detail": "internal package"
+  },
+  {
+   "id": "be:scheduled_tasks",
+   "label": "Scheduled-task triggers",
+   "kind": "backend",
+   "detail": "internal package"
+  },
+  {
+   "id": "be:sessions_tokens",
+   "label": "Session tokens",
+   "kind": "backend",
+   "detail": "internal package"
+  },
+  {
+   "id": "be:schemas",
+   "label": "Schemas",
+   "kind": "backend",
+   "detail": "internal package"
+  },
+  {
+   "id": "col:user-details",
+   "label": "user-details",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:pending-cycle-entries",
+   "label": "pending-cycle-entries",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:faceoff-creation-tracker-collection",
+   "label": "faceoff-creation-tracker-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:faceoff-details",
+   "label": "faceoff-details",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:instagram-profile-taps",
+   "label": "instagram-profile-taps",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:events-collection",
+   "label": "events-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "lam:compress-validation",
+   "label": "Compress, validate, render, publish",
+   "kind": "lambda",
+   "detail": "9758 lines"
+  },
+  {
+   "id": "col:accepted-faceoff-requests",
+   "label": "accepted-faceoff-requests",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:content-check-collection",
+   "label": "content-check-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:faceoff-outbox",
+   "label": "faceoff-outbox",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:faceoff-requests",
+   "label": "faceoff-requests",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:hashtags-collection",
+   "label": "hashtags-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:ig_accounts",
+   "label": "ig_accounts",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:ig_entries",
+   "label": "ig_entries",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:ig_faceoffs",
+   "label": "ig_faceoffs",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:ig_leaderboard_publications",
+   "label": "ig_leaderboard_publications",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:ig_notification_ledger",
+   "label": "ig_notification_ledger",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:ig_result_post_publications",
+   "label": "ig_result_post_publications",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:leaderboard-snapshots",
+   "label": "leaderboard-snapshots",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:notification-collection",
+   "label": "notification-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:tournaments-collection",
+   "label": "tournaments-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:tournaments-ref-temp-collection",
+   "label": "tournaments-ref-temp-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:user-faceoff-ref-collection",
+   "label": "user-faceoff-ref-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "lam:faceoff_win_check",
+   "label": "Win check",
+   "kind": "lambda",
+   "detail": "1278 lines"
+  },
+  {
+   "id": "col:arccoins-redeem-collection",
+   "label": "arccoins-redeem-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:deleted-creator-identities",
+   "label": "deleted-creator-identities",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:eligible-faceoffs-ref-collection",
+   "label": "eligible-faceoffs-ref-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:faceoff-notification-ledger",
+   "label": "faceoff-notification-ledger",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:reward-collection",
+   "label": "reward-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:votes-collection",
+   "label": "votes-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:won-faceoff-ref-collection",
+   "label": "won-faceoff-ref-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "lam:tournament_handle",
+   "label": "Tournament and leaderboard handler",
+   "kind": "lambda",
+   "detail": "5350 lines"
+  },
+  {
+   "id": "col:active_tournament_users",
+   "label": "active_tournament_users",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:annoucements-collection",
+   "label": "annoucements-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:application-config",
+   "label": "application-config",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:tournament-hashtags-collection",
+   "label": "tournament-hashtags-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:tournaments-ref-collection",
+   "label": "tournaments-ref-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "lam:account_operations",
+   "label": "Account operations",
+   "kind": "lambda",
+   "detail": "805 lines"
+  },
+  {
+   "id": "col:block-details",
+   "label": "block-details",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:comments-collection",
+   "label": "comments-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:declined-faceoff-requests",
+   "label": "declined-faceoff-requests",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:events-consent-collection",
+   "label": "events-consent-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:messages",
+   "label": "messages",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:report-faceoff-details",
+   "label": "report-faceoff-details",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:report-user-details",
+   "label": "report-user-details",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:saved-faceoffs",
+   "label": "saved-faceoffs",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:searches-collection",
+   "label": "searches-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:social-connections",
+   "label": "social-connections",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:stories-collection",
+   "label": "stories-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "lam:generate_content",
+   "label": "Content generator",
+   "kind": "lambda",
+   "detail": "384 lines"
+  },
+  {
+   "id": "col:faceoffs-content-collection",
+   "label": "faceoffs-content-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "col:source-collection",
+   "label": "source-collection",
+   "kind": "collection",
+   "detail": "MongoDB collection"
+  },
+  {
+   "id": "lam:notification_outbox_replay",
+   "label": "Notification outbox replay",
+   "kind": "lambda",
+   "detail": "244 lines"
+  },
+  {
+   "id": "lam:faceoff_attempt_cleanup",
+   "label": "Attempt cleanup",
+   "kind": "lambda",
+   "detail": "148 lines"
+  },
+  {
+   "id": "cloud:s3",
+   "label": "Amazon S3",
+   "kind": "cloud",
+   "detail": ""
+  },
+  {
+   "id": "cloud:scheduler",
+   "label": "EventBridge Scheduler",
+   "kind": "cloud",
+   "detail": ""
+  },
+  {
+   "id": "cloud:secrets",
+   "label": "AWS Secrets Manager",
+   "kind": "cloud",
+   "detail": ""
+  },
+  {
+   "id": "cloud:cdn",
+   "label": "CloudFront",
+   "kind": "cloud",
+   "detail": ""
+  },
+  {
+   "id": "cloud:mongo",
+   "label": "MongoDB Atlas",
+   "kind": "cloud",
+   "detail": ""
+  },
+  {
+   "id": "cloud:redis",
+   "label": "Redis",
+   "kind": "cloud",
+   "detail": ""
+  },
+  {
+   "id": "cloud:edge",
+   "label": "Cloudflare + nginx + Docker host",
+   "kind": "cloud",
+   "detail": ""
+  },
+  {
+   "id": "ext:meta-graph",
+   "label": "Meta Graph API",
+   "kind": "external",
+   "detail": ""
+  },
+  {
+   "id": "ext:onesignal",
+   "label": "OneSignal",
+   "kind": "external",
+   "detail": ""
+  },
+  {
+   "id": "ext:github",
+   "label": "GitHub (leaderboard snapshot)",
+   "kind": "external",
+   "detail": ""
+  },
+  {
+   "id": "ext:ffmpeg",
+   "label": "FFmpeg",
+   "kind": "library",
+   "detail": ""
+  },
+  {
+   "id": "ext:nudenet",
+   "label": "NudeNet moderation",
+   "kind": "library",
+   "detail": ""
+  },
+  {
+   "id": "ext:chromium",
+   "label": "Headless Chromium",
+   "kind": "library",
+   "detail": ""
+  },
+  {
+   "id": "ext:pillow",
+   "label": "Pillow",
+   "kind": "library",
+   "detail": ""
+  },
+  {
+   "id": "mob:authentication",
+   "label": "Authentication",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:feed",
+   "label": "Feed",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:compete",
+   "label": "Compete",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:createPost",
+   "label": "Create post",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:explore",
+   "label": "Explore",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:leaderboard",
+   "label": "Leaderboard",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:profile",
+   "label": "Profile",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:settings",
+   "label": "Settings",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:messages",
+   "label": "Messages",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:notifications",
+   "label": "Notifications",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:events",
+   "label": "Events",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:instagram",
+   "label": "Instagram connect",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:saved",
+   "label": "Saved",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:marketplace",
+   "label": "Marketplace",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:cycle-submission",
+   "label": "Weekly cycle submission",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "mob:native-upload",
+   "label": "Native upload",
+   "kind": "mobile",
+   "detail": ""
+  },
+  {
+   "id": "web:site",
+   "label": "Marketing site (static)",
+   "kind": "web",
+   "detail": ""
+  },
+  {
+   "id": "web:submit",
+   "label": "Submission wizard",
+   "kind": "web",
+   "detail": ""
+  },
+  {
+   "id": "web:publish",
+   "label": "Publish page",
+   "kind": "web",
+   "detail": ""
+  },
+  {
+   "id": "req:settings",
+   "label": "requests/settings",
+   "kind": "request",
+   "detail": "mobile request module"
+  },
+  {
+   "id": "req:endpoints",
+   "label": "requests/endpoints",
+   "kind": "request",
+   "detail": "mobile request module"
+  },
+  {
+   "id": "req:profile",
+   "label": "requests/profile",
+   "kind": "request",
+   "detail": "mobile request module"
+  },
+  {
+   "id": "req:search",
+   "label": "requests/search",
+   "kind": "request",
+   "detail": "mobile request module"
+  },
+  {
+   "id": "req:faceoffs",
+   "label": "requests/faceoffs",
+   "kind": "request",
+   "detail": "mobile request module"
+  },
+  {
+   "id": "req:feed",
+   "label": "requests/feed",
+   "kind": "request",
+   "detail": "mobile request module"
+  },
+  {
+   "id": "req:register",
+   "label": "requests/register",
+   "kind": "request",
+   "detail": "mobile request module"
+  },
+  {
+   "id": "req:notifications",
+   "label": "requests/notifications",
+   "kind": "request",
+   "detail": "mobile request module"
+  },
+  {
+   "id": "req:core",
+   "label": "requests/core",
+   "kind": "request",
+   "detail": "mobile request module"
+  },
+  {
+   "id": "req:leaderboard",
+   "label": "requests/leaderboard",
+   "kind": "request",
+   "detail": "mobile request module"
+  },
+  {
+   "id": "req:messaging",
+   "label": "requests/messaging",
+   "kind": "request",
+   "detail": "mobile request module"
+  }
+ ],
+ "edges": [
+  {
+   "source": "be:database",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:database",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:database",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:database",
+   "target": "be:services",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:database",
+   "target": "be:tracker",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/interactions",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/interactions",
+   "target": "be:core/content",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/interactions",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/interactions",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/interactions",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/interactions",
+   "target": "be:services",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/interactions",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/interactions",
+   "target": "be:verifications",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "be:authentication",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "be:services",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "be:tracker",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/content",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/content",
+   "target": "be:core/interactions",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/content",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/content",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/content",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/content",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/stories",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/stories",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/stories",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/stories",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/stories",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "be:authentication",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "be:core/faceoffs",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "be:tracker",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/services",
+   "target": "be:authentication",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/services",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/services",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/services",
+   "target": "be:core/content",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/services",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/services",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/services",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/services",
+   "target": "be:scheduled_tasks",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/services",
+   "target": "be:services",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/services",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/faceoffs",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/faceoffs",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/faceoffs",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/faceoffs",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/faceoffs",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/faceoffs",
+   "target": "be:services",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/faceoffs",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:security",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:auth",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:auth",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:auth",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:auth",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:auth",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:auth",
+   "target": "be:services",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:auth",
+   "target": "be:sessions_tokens",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:auth",
+   "target": "be:verifications",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:verifications",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:verifications",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:verifications",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:verifications",
+   "target": "be:sessions_tokens",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:tracker",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:tracker",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:tracker",
+   "target": "be:core/cycle-submission",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:tracker",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:tracker",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:tracker",
+   "target": "be:scheduled_tasks",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:tracker",
+   "target": "be:services",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:models",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:models",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:models",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:status",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:scheduled_tasks",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:scheduled_tasks",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:scheduled_tasks",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:scheduled_tasks",
+   "target": "be:tracker",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:schemas",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:info",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:connections",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:events",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:events",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:events",
+   "target": "be:core/content",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:events",
+   "target": "be:core/faceoffs",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:events",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:events",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:events",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:events",
+   "target": "be:scheduled_tasks",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:events",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:sessions_tokens",
+   "target": "be:authentication",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:sessions_tokens",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:sessions_tokens",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:sessions_tokens",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:sessions_tokens",
+   "target": "be:tracker",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:main",
+   "target": "be:authentication",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:main",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:main",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:main",
+   "target": "be:services",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:main",
+   "target": "be:sessions_tokens",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:main",
+   "target": "be:tracker",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:authentication",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:authentication",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:authentication",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:authentication",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:authentication",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:authentication",
+   "target": "be:services",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:authentication",
+   "target": "be:sessions_tokens",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:authentication",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:authentication",
+   "target": "be:tracker",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:base",
+   "target": "be:authentication",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:base",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:base",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:base",
+   "target": "be:core/content",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:base",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:base",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:base",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:base",
+   "target": "be:services",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:base",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:base",
+   "target": "be:verifications",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:services",
+   "target": "be:authentication",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:services",
+   "target": "be:config",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:services",
+   "target": "be:connections",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:services",
+   "target": "be:database",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:services",
+   "target": "be:main",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:services",
+   "target": "be:models",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:services",
+   "target": "be:scheduled_tasks",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:services",
+   "target": "be:sessions_tokens",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:services",
+   "target": "be:status",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:services",
+   "target": "be:tracker",
+   "label": "imports",
+   "kind": "imports"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "col:pending-cycle-entries",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "col:pending-cycle-entries",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "col:faceoff-creation-tracker-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "col:faceoff-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:events",
+   "target": "col:faceoff-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:authentication",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:base",
+   "target": "col:instagram-profile-taps",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:base",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:base",
+   "target": "col:events-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "be:services",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:accepted-faceoff-requests",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:content-check-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:events-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:faceoff-creation-tracker-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:faceoff-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:faceoff-outbox",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:faceoff-requests",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:hashtags-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:ig_accounts",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:ig_entries",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:ig_faceoffs",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:ig_leaderboard_publications",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:ig_notification_ledger",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:ig_result_post_publications",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:leaderboard-snapshots",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:notification-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:tournaments-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:tournaments-ref-temp-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "col:user-faceoff-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "cloud:s3",
+   "label": "objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "cloud:scheduler",
+   "label": "one-shot schedules",
+   "kind": "cloud"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "ext:meta-graph",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "ext:onesignal",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "ext:ffmpeg",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "ext:nudenet",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "ext:chromium",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:compress-validation",
+   "target": "ext:pillow",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:arccoins-redeem-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:deleted-creator-identities",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:eligible-faceoffs-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:faceoff-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:faceoff-notification-ledger",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:faceoff-outbox",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:faceoff-requests",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:hashtags-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:ig_accounts",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:notification-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:reward-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:votes-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "col:won-faceoff-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "cloud:scheduler",
+   "label": "one-shot schedules",
+   "kind": "cloud"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "ext:meta-graph",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:faceoff_win_check",
+   "target": "ext:onesignal",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:accepted-faceoff-requests",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:active_tournament_users",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:annoucements-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:application-config",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:pending-cycle-entries",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:content-check-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:events-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:faceoff-creation-tracker-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:faceoff-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:faceoff-outbox",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:faceoff-requests",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:hashtags-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:leaderboard-snapshots",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:notification-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:tournament-hashtags-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:tournaments-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:tournaments-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:tournaments-ref-temp-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "col:user-faceoff-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "cloud:scheduler",
+   "label": "one-shot schedules",
+   "kind": "cloud"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "cloud:secrets",
+   "label": "secrets",
+   "kind": "cloud"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "ext:onesignal",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "ext:github",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:accepted-faceoff-requests",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:active_tournament_users",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:arccoins-redeem-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:pending-cycle-entries",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:block-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:comments-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:declined-faceoff-requests",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:deleted-creator-identities",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:eligible-faceoffs-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:events-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:events-consent-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:faceoff-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:faceoff-notification-ledger",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:faceoff-outbox",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:faceoff-requests",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:messages",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:notification-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:report-faceoff-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:report-user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:reward-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:saved-faceoffs",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:searches-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:social-connections",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:stories-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:tournaments-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:tournaments-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:tournaments-ref-temp-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:user-faceoff-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:votes-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "col:won-faceoff-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "cloud:s3",
+   "label": "objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "lam:account_operations",
+   "target": "ext:onesignal",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:faceoff-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:faceoff-requests",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:faceoffs-content-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:hashtags-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:source-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:tournament-hashtags-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:tournaments-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:tournaments-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:tournaments-ref-temp-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "col:user-faceoff-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "cloud:scheduler",
+   "label": "one-shot schedules",
+   "kind": "cloud"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "ext:onesignal",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:notification_outbox_replay",
+   "target": "col:faceoff-outbox",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:notification_outbox_replay",
+   "target": "col:notification-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:notification_outbox_replay",
+   "target": "col:user-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:notification_outbox_replay",
+   "target": "ext:onesignal",
+   "label": "calls",
+   "kind": "external"
+  },
+  {
+   "source": "lam:faceoff_attempt_cleanup",
+   "target": "col:faceoff-creation-tracker-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_attempt_cleanup",
+   "target": "col:faceoff-details",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_attempt_cleanup",
+   "target": "col:faceoff-requests",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_attempt_cleanup",
+   "target": "col:tournaments-ref-temp-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_attempt_cleanup",
+   "target": "col:user-faceoff-ref-collection",
+   "label": "reads/writes",
+   "kind": "data"
+  },
+  {
+   "source": "lam:faceoff_attempt_cleanup",
+   "target": "cloud:s3",
+   "label": "objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "lam:compress-validation",
+   "label": "invokes",
+   "kind": "invoke"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "lam:compress-validation",
+   "label": "invokes",
+   "kind": "invoke"
+  },
+  {
+   "source": "be:core/faceoffs",
+   "target": "lam:compress-validation",
+   "label": "invokes",
+   "kind": "invoke"
+  },
+  {
+   "source": "be:events",
+   "target": "lam:compress-validation",
+   "label": "invokes",
+   "kind": "invoke"
+  },
+  {
+   "source": "be:base",
+   "target": "lam:compress-validation",
+   "label": "invokes",
+   "kind": "invoke"
+  },
+  {
+   "source": "be:scheduled_tasks",
+   "target": "lam:faceoff_win_check",
+   "label": "invokes",
+   "kind": "invoke"
+  },
+  {
+   "source": "be:scheduled_tasks",
+   "target": "lam:tournament_handle",
+   "label": "invokes",
+   "kind": "invoke"
+  },
+  {
+   "source": "be:scheduled_tasks",
+   "target": "lam:account_operations",
+   "label": "invokes",
+   "kind": "invoke"
+  },
+  {
+   "source": "be:services",
+   "target": "lam:account_operations",
+   "label": "invokes",
+   "kind": "invoke"
+  },
+  {
+   "source": "lam:tournament_handle",
+   "target": "lam:compress-validation",
+   "label": "invokes (leaderboard render)",
+   "kind": "invoke"
+  },
+  {
+   "source": "lam:generate_content",
+   "target": "lam:faceoff_win_check",
+   "label": "looks up and arms schedule for",
+   "kind": "invoke"
+  },
+  {
+   "source": "be:base",
+   "target": "cloud:s3",
+   "label": "presigned URLs, objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:connections",
+   "target": "cloud:s3",
+   "label": "presigned URLs, objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:core/cycle-submission",
+   "target": "cloud:s3",
+   "label": "presigned URLs, objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:core/faceoffs",
+   "target": "cloud:s3",
+   "label": "presigned URLs, objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "cloud:s3",
+   "label": "presigned URLs, objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:core/services",
+   "target": "cloud:s3",
+   "label": "presigned URLs, objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:events",
+   "target": "cloud:s3",
+   "label": "presigned URLs, objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:main",
+   "target": "cloud:s3",
+   "label": "presigned URLs, objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:models",
+   "target": "cloud:s3",
+   "label": "presigned URLs, objects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:authentication",
+   "target": "cloud:redis",
+   "label": "sessions, limits, one-time codes, cache",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:base",
+   "target": "cloud:redis",
+   "label": "sessions, limits, one-time codes, cache",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:core/content",
+   "target": "cloud:redis",
+   "label": "sessions, limits, one-time codes, cache",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:core/interactions",
+   "target": "cloud:redis",
+   "label": "sessions, limits, one-time codes, cache",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:core/services",
+   "target": "cloud:redis",
+   "label": "sessions, limits, one-time codes, cache",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:database",
+   "target": "cloud:redis",
+   "label": "sessions, limits, one-time codes, cache",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:main",
+   "target": "cloud:redis",
+   "label": "sessions, limits, one-time codes, cache",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:services",
+   "target": "cloud:redis",
+   "label": "sessions, limits, one-time codes, cache",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:sessions_tokens",
+   "target": "cloud:redis",
+   "label": "sessions, limits, one-time codes, cache",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:tracker",
+   "target": "cloud:redis",
+   "label": "sessions, limits, one-time codes, cache",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:database",
+   "target": "cloud:mongo",
+   "label": "connects",
+   "kind": "cloud"
+  },
+  {
+   "source": "be:services",
+   "target": "ext:onesignal",
+   "label": "push",
+   "kind": "external"
+  },
+  {
+   "source": "be:core/instagram_publish",
+   "target": "ext:meta-graph",
+   "label": "OAuth, DMs, publish",
+   "kind": "external"
+  },
+  {
+   "source": "ext:meta-graph",
+   "target": "be:core/instagram_publish",
+   "label": "webhooks",
+   "kind": "webhook"
+  },
+  {
+   "source": "ext:github",
+   "target": "web:site",
+   "label": "snapshot JSON files",
+   "kind": "data"
+  },
+  {
+   "source": "mob:authentication",
+   "target": "be:authentication",
+   "label": "14 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:authentication",
+   "target": "be:services",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:feed",
+   "target": "be:authentication",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:feed",
+   "target": "be:core/content",
+   "label": "6 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:compete",
+   "target": "be:base",
+   "label": "2 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:compete",
+   "target": "be:core/content",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:compete",
+   "target": "be:services",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:createPost",
+   "target": "be:core/faceoffs",
+   "label": "3 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:createPost",
+   "target": "be:core/services",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:profile",
+   "target": "be:authentication",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:profile",
+   "target": "be:core/interactions",
+   "label": "5 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:profile",
+   "target": "be:base",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:profile",
+   "target": "be:core/content",
+   "label": "4 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:settings",
+   "target": "be:authentication",
+   "label": "3 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:settings",
+   "target": "be:base",
+   "label": "6 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:settings",
+   "target": "be:core/faceoffs",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:notifications",
+   "target": "be:core/services",
+   "label": "3 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:events",
+   "target": "be:events",
+   "label": "6 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:events",
+   "target": "be:base",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:saved",
+   "target": "be:core/content",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:cycle-submission",
+   "target": "be:core/cycle-submission",
+   "label": "9 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:native-upload",
+   "target": "be:core/cycle-submission",
+   "label": "6 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:notifications",
+   "target": "ext:onesignal",
+   "label": "push registration",
+   "kind": "external"
+  },
+  {
+   "source": "web:submit",
+   "target": "be:authentication",
+   "label": "2 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "web:submit",
+   "target": "be:core/cycle-submission",
+   "label": "3 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "web:publish",
+   "target": "be:core/instagram_publish",
+   "label": "3 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "mob:settings",
+   "target": "req:settings",
+   "label": "5 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:messages",
+   "target": "req:endpoints",
+   "label": "2 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:marketplace",
+   "target": "req:profile",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:explore",
+   "target": "req:search",
+   "label": "5 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:profile",
+   "target": "req:endpoints",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:profile",
+   "target": "req:faceoffs",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:profile",
+   "target": "req:profile",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:cycle-submission",
+   "target": "req:profile",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:feed",
+   "target": "req:feed",
+   "label": "7 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:feed",
+   "target": "req:faceoffs",
+   "label": "5 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:events",
+   "target": "req:endpoints",
+   "label": "6 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:authentication",
+   "target": "req:register",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:authentication",
+   "target": "req:feed",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:notifications",
+   "target": "req:notifications",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "req:register",
+   "target": "be:authentication",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:endpoints",
+   "target": "be:authentication",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:endpoints",
+   "target": "be:events",
+   "label": "3 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:endpoints",
+   "target": "be:base",
+   "label": "7 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:endpoints",
+   "target": "be:core/interactions",
+   "label": "4 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:endpoints",
+   "target": "be:core/services",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:settings",
+   "target": "be:core/interactions",
+   "label": "2 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:settings",
+   "target": "be:base",
+   "label": "8 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:settings",
+   "target": "be:auth",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:settings",
+   "target": "be:services",
+   "label": "3 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:settings",
+   "target": "be:core/services",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:settings",
+   "target": "be:authentication",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:search",
+   "target": "be:base",
+   "label": "12 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:search",
+   "target": "be:core/interactions",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:search",
+   "target": "be:core/content",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:profile",
+   "target": "be:base",
+   "label": "5 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:profile",
+   "target": "be:authentication",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:profile",
+   "target": "be:core/content",
+   "label": "3 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:profile",
+   "target": "be:core/interactions",
+   "label": "4 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:feed",
+   "target": "be:core/services",
+   "label": "4 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:feed",
+   "target": "be:core/content",
+   "label": "13 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:notifications",
+   "target": "be:core/services",
+   "label": "2 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:faceoffs",
+   "target": "be:core/interactions",
+   "label": "6 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:faceoffs",
+   "target": "be:core/services",
+   "label": "5 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:faceoffs",
+   "target": "be:base",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:faceoffs",
+   "target": "be:core/instagram_publish",
+   "label": "1 endpoint(s)",
+   "kind": "http"
+  },
+  {
+   "source": "req:core",
+   "target": "req:endpoints",
+   "label": "uses endpoint table",
+   "kind": "imports"
+  },
+  {
+   "source": "req:leaderboard",
+   "target": "req:endpoints",
+   "label": "uses endpoint table",
+   "kind": "imports"
+  },
+  {
+   "source": "req:feed",
+   "target": "req:endpoints",
+   "label": "uses endpoint table",
+   "kind": "imports"
+  },
+  {
+   "source": "req:messaging",
+   "target": "req:endpoints",
+   "label": "uses endpoint table",
+   "kind": "imports"
+  },
+  {
+   "source": "req:notifications",
+   "target": "req:endpoints",
+   "label": "uses endpoint table",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:saved",
+   "target": "req:core",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:createPost",
+   "target": "req:core",
+   "label": "3 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:settings",
+   "target": "req:core",
+   "label": "6 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:messages",
+   "target": "req:core",
+   "label": "2 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:native-upload",
+   "target": "req:core",
+   "label": "3 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:compete",
+   "target": "req:core",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:leaderboard",
+   "target": "req:leaderboard",
+   "label": "2 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:profile",
+   "target": "req:core",
+   "label": "8 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:cycle-submission",
+   "target": "req:core",
+   "label": "4 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:feed",
+   "target": "req:core",
+   "label": "4 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:events",
+   "target": "req:core",
+   "label": "11 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:authentication",
+   "target": "req:core",
+   "label": "3 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:instagram",
+   "target": "req:core",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "mob:notifications",
+   "target": "req:core",
+   "label": "1 import(s)",
+   "kind": "imports"
+  },
+  {
+   "source": "be:models",
+   "target": "cloud:cdn",
+   "label": "builds media URLs on CDN domains",
+   "kind": "cloud"
+  },
+  {
+   "source": "cloud:edge",
+   "target": "be:main",
+   "label": "nginx proxies to the API container",
+   "kind": "cloud"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1014" width="1000" height="1014" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: State change: result decided, round advanced, vote received → Build notification + dedupe key → Dedupe key set</title><desc id="d">Diagram: State change: result decided, round advanced, vote received → Build notification + dedupe key → Dedupe key set</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern><symbol id="ic-lambda" viewBox="0 0 256 256"><defs><linearGradient id="SVGeyciVcvH" x1="0%" x2="100%" y1="100%" y2="0%"><stop offset="0%" stop-color="#c8511b"/><stop offset="100%" stop-color="#f90"/></linearGradient></defs><path fill="url(#SVGeyciVcvH)" d="M0 0h256v256H0z"/><path fill="#fff" d="M89.624 211.2H49.89l43.945-91.853l19.912 40.992zm7.079-100.63a3.22 3.22 0 0 0-2.887-1.805h-.01a3.2 3.2 0 0 0-2.886 1.82L41.913 213.022a3.203 3.203 0 0 0 2.893 4.58l46.848-.001a3.21 3.21 0 0 0 2.9-1.83l25.65-54.08a3.18 3.18 0 0 0-.016-2.762zM207.985 211.2h-39.477L105.174 78.624a3.21 3.21 0 0 0-2.897-1.824h-25.83l.03-32h50.626l63.042 132.573a3.21 3.21 0 0 0 2.897 1.827h14.943zm3.208-38.4h-16.121L132.03 40.227a3.21 3.21 0 0 0-2.9-1.827H73.273a3.206 3.206 0 0 0-3.208 3.197l-.035 38.4c0 .851.333 1.664.94 2.265c.6.602 1.414.938 2.267.938h27.017l63.337 132.576a3.2 3.2 0 0 0 2.893 1.824h44.709a3.203 3.203 0 0 0 3.207-3.2V176c0-1.766-1.434-3.2-3.207-3.2"/></symbol></defs><rect width="1000" height="1014" rx="16" fill="#0d1117"/><rect width="1000" height="1014" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="1012.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M440.0,86.0 V132.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,204.0 V250.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,322.0 V345.0 H285.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,322.0 V345.0 H595.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M285.0,440.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M285.0,440.0 V463.0 H440.0 V722.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,440.0 V463.0 H440.0 V722.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,794.0 V840.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M285.0,440.0 V463.0 H595.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,440.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M595.0,558.0 V581.0 H440.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,676.0 V722.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="404.0" y="14.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,36.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="490.0" y="38.0" font-size="14.5" font-weight="650" fill="#e6edf3">State change: result</text>
+<text x="490.0" y="55.0" font-size="14.5" font-weight="650" fill="#e6edf3">decided, round advanced,</text>
+<text x="490.0" y="72.0" font-size="14.5" font-weight="650" fill="#e6edf3">vote received</text>
+<rect x="404.0" y="132.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,154.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" />
+  <path d="m18 15 4-4" />
+  <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" /></g>
+<text x="490.0" y="164.5" font-size="14.5" font-weight="650" fill="#e6edf3">Build notification +</text>
+<text x="490.0" y="181.5" font-size="14.5" font-weight="650" fill="#e6edf3">dedupe key</text>
+<rect x="404.0" y="250.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(426.0,272.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="490.0" y="291.0" font-size="14.5" font-weight="650" fill="#e6edf3">Dedupe key set?</text>
+<rect x="249.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,390.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+  <path d="m15 5 4 4" /></g>
+<text x="335.0" y="392.0" font-size="14.5" font-weight="650" fill="#e6edf3">Upsert on username +</text>
+<text x="335.0" y="409.0" font-size="14.5" font-weight="650" fill="#e6edf3">dedupe key, set-on-</text>
+<text x="335.0" y="426.0" font-size="14.5" font-weight="650" fill="#e6edf3">insert</text>
+<rect x="559.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(581.0,390.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+  <path d="m15 5 4 4" /></g>
+<text x="645.0" y="409.0" font-size="14.5" font-weight="650" fill="#e6edf3">Insert</text>
+<rect x="249.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(271.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="335.0" y="527.0" font-size="14.5" font-weight="650" fill="#e6edf3">Return: nothing to do</text>
+<rect x="559.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(581.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12" />
+  <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11" /></g>
+<text x="645.0" y="518.5" font-size="14.5" font-weight="650" fill="#e6edf3">Queue outbox event:</text>
+<text x="645.0" y="535.5" font-size="14.5" font-weight="650" fill="#e6edf3">PENDING</text>
+<rect x="404.0" y="604.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="416.0" y="616.0" width="48.0" height="48.0" rx="10" fill="#ffffff"/><use href="#ic-lambda" x="421.0" y="621.0" width="38.0" height="38.0"/>
+<text x="490.0" y="645.0" font-size="14.5" font-weight="650" fill="#e6edf3">Replay Lambda</text>
+<rect x="404.0" y="722.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,744.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" /></g>
+<text x="490.0" y="754.5" font-size="14.5" font-weight="650" fill="#e6edf3">Increment user's unread</text>
+<text x="490.0" y="771.5" font-size="14.5" font-weight="650" fill="#e6edf3">count</text>
+<rect x="404.0" y="840.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,862.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="490.0" y="881.0" font-size="14.5" font-weight="650" fill="#e6edf3">Done</text>
+<rect x="341.5" y="335.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="362.5" y="349.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text>
+<rect x="500.0" y="335.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="517.5" y="349.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="224.0" y="453.0" width="122" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="285.0" y="467.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Already existed</text>
+<rect x="328.5" y="453.0" width="68" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="362.5" y="467.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Created</text>
+<rect x="389.0" y="453.0" width="102" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="440.0" y="467.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Write failed</text>
+<rect x="544.0" y="453.0" width="102" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="595.0" y="467.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Write failed</text>
+<rect x="392.5" y="689.0" width="95" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="440.0" y="703.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Retry write</text></svg>

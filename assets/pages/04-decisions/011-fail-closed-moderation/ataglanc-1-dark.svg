@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Moderate media → Could it evaluate? → Error: not published, not accused, retryable → Flagged?</title><desc id="d">Diagram: Moderate media → Could it evaluate? → Error: not published, not accused, retryable → Flagged?</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern></defs><rect width="1000" height="460" rx="16" fill="#0d1117"/><rect width="1000" height="460" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="458.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M198.5,178.0 H351.5" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M423.5,178.0 H500.0 V104.0 H576.5" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M423.5,178.0 H500.0 V252.0 H576.5" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M648.5,252.0 H725.0 V178.0 H801.5" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M648.5,252.0 H725.0 V326.0 H801.5" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="126.5" y="142.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(148.5,164.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+<text x="162.5" y="234.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Moderate media</text>
+<rect x="351.5" y="142.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(373.5,164.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="387.5" y="234.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Could it evaluate?</text>
+<rect x="576.5" y="68.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(598.5,90.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+  <path d="M12 9v4" />
+  <path d="M12 17h.01" /></g>
+<text x="612.5" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Error: not</text>
+<text x="612.5" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">published, not</text>
+<text x="612.5" y="194.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">accused, retryable</text>
+<rect x="576.5" y="216.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(598.5,238.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<text x="612.5" y="308.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Flagged?</text>
+<rect x="801.5" y="142.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(823.5,164.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+<text x="837.5" y="234.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Safe: may go live</text>
+<rect x="801.5" y="290.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(823.5,312.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+  <path d="M12 9v4" />
+  <path d="M12 17h.01" /></g>
+<text x="837.5" y="382.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Unsafe: quarantine,</text>
+<text x="837.5" y="399.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">review queue,</text>
+<text x="837.5" y="416.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">notify</text>
+<rect x="520.75" y="94.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="538.25" y="108.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="517.25" y="242.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="538.25" y="256.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text>
+<rect x="745.75" y="168.0" width="35" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="763.25" y="182.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">No</text>
+<rect x="742.25" y="316.0" width="42" height="20" rx="10" fill="#161b22" stroke="#30363d"/><text x="763.25" y="330.0" text-anchor="middle" font-size="11" font-weight="600" fill="#9198a1">Yes</text></svg>

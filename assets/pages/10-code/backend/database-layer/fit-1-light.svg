@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 534" width="1000" height="534" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Routers → Domain classes: User, Faceoffdb, Votes, Comments, ... → AllTables: collection variables → MongoDB At</title><desc id="d">Diagram: Routers → Domain classes: User, Faceoffdb, Votes, Comments, ... → AllTables: collection variables → MongoDB At</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#59636e"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#c9d1d9"/></pattern><symbol id="ic-mongo" viewBox="0 0 256 549"><path fill="#01ec64" d="M175.622 61.108C152.612 33.807 132.797 6.078 128.749.32a1.03 1.03 0 0 0-1.492 0c-4.048 5.759-23.863 33.487-46.874 60.788c-197.507 251.896 31.108 421.89 31.108 421.89l1.917 1.28c1.704 26.234 5.966 63.988 5.966 63.988h17.045s4.26-37.54 5.965-63.987l1.918-1.494c.213.214 228.828-169.78 31.32-421.677m-47.726 418.05s-10.227-8.744-12.997-13.222v-.428l12.358-274.292c0-.853 1.279-.853 1.279 0l12.357 274.292v.428c-2.77 4.478-12.997 13.223-12.997 13.223"/></symbol></defs><rect width="1000" height="534" rx="16" fill="#f6f8fa"/><rect width="1000" height="534" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="532.5" rx="15.5" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<path class="e" d="M198.5,252.0 H275.0 V104.0 H351.5" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M423.5,104.0 H576.5" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M648.5,104.0 H801.5" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M648.5,104.0 H725.0 V252.0 H801.5" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M198.5,252.0 H351.5" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M198.5,252.0 H275.0 V400.0 H351.5" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="126.5" y="216.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(148.5,238.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+  <line x1="6" x2="6.01" y1="6" y2="6" />
+  <line x1="6" x2="6.01" y1="18" y2="18" /></g>
+<text x="162.5" y="308.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Routers</text>
+<rect x="351.5" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(373.5,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="387.5" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Domain classes:</text>
+<text x="387.5" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">User, Faceoffdb,</text>
+<text x="387.5" y="194.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Votes, Comments…</text>
+<rect x="351.5" y="216.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(373.5,238.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></g>
+<text x="387.5" y="308.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Models: urls</text>
+<text x="387.5" y="325.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">(signed S3 URLs),</text>
+<text x="387.5" y="342.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">mailbody, general…</text>
+<rect x="351.5" y="364.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(373.5,386.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></g>
+<text x="387.5" y="456.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Schemas: auth</text>
+<text x="387.5" y="473.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">request models</text>
+<rect x="576.5" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(598.5,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+  <path d="M3 12a9 3 0 0 0 18 0" /></g>
+<text x="612.5" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">AllTables:</text>
+<text x="612.5" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">collection</text>
+<text x="612.5" y="194.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">variables</text>
+<rect x="801.5" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<use href="#ic-mongo" x="828.6402550091075" y="85.0" width="17.719489981785063" height="38.0"/>
+<text x="837.5" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">MongoDB Atlas</text>
+<rect x="801.5" y="216.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(823.5,238.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+  <path d="m15 5 4 4" /></g>
+<text x="837.5" y="308.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">create_db_indexes</text>
+<text x="837.5" y="325.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">at startup</text></svg>

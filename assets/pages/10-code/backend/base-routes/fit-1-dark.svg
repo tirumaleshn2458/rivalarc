@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 978" width="1000" height="978" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Diagram: Mobile screens → Profile / selectedProfile → Search: users, hashtags, trending, recommended → Settings: bio, p</title><desc id="d">Diagram: Mobile screens → Profile / selectedProfile → Search: users, hashtags, trending, recommended → Settings: bio, p</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern></defs><rect width="1000" height="978" rx="16" fill="#0d1117"/><rect width="1000" height="978" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="976.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M286.0,474.0 H375.0 V104.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M286.0,474.0 H375.0 V252.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M286.0,474.0 H375.0 V400.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M286.0,474.0 H375.0 V548.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M286.0,474.0 H375.0 V696.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M286.0,474.0 H375.0 V844.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,104.0 H625.0 V474.0 H714.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,252.0 H625.0 V474.0 H714.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,400.0 H625.0 V474.0 H714.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,548.0 H625.0 V474.0 H714.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,696.0 H625.0 V474.0 H714.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,844.0 H625.0 V474.0 H714.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,696.0 H714.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="214.0" y="438.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(236.0,460.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" />
+  <path d="M12 18h.01" /></g>
+<text x="250.0" y="530.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Mobile screens</text>
+<rect x="464.0" y="68.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(486.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="500.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Profile /</text>
+<text x="500.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">selectedProfile</text>
+<rect x="464.0" y="216.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(486.0,238.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" /></g>
+<text x="500.0" y="308.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Search: users,</text>
+<text x="500.0" y="325.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">hashtags, trending,</text>
+<text x="500.0" y="342.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">recommended</text>
+<rect x="464.0" y="364.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(486.0,386.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" /></g>
+<text x="500.0" y="456.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Settings: bio,</text>
+<text x="500.0" y="473.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">password, email,</text>
+<text x="500.0" y="490.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">privacy, push</text>
+<rect x="464.0" y="512.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(486.0,534.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></g>
+<text x="500.0" y="604.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Notifications:</text>
+<text x="500.0" y="621.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">list, unread count,</text>
+<text x="500.0" y="638.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">mark read</text>
+<rect x="464.0" y="660.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(486.0,682.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="500.0" y="752.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Leaderboard:</text>
+<text x="500.0" y="769.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">weekly, overall,</text>
+<text x="500.0" y="786.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">categories</text>
+<rect x="464.0" y="808.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(486.0,830.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" /></g>
+<text x="500.0" y="900.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Arccoins: redeem</text>
+<text x="500.0" y="917.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">records, claim</text>
+<rect x="714.0" y="438.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(736.0,460.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+  <path d="M3 12a9 3 0 0 0 18 0" /></g>
+<text x="750.0" y="530.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Database package</text>
+<rect x="714.0" y="660.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(736.0,682.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="750.0" y="752.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Leaderboard</text>
+<text x="750.0" y="769.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">snapshots</text>
+<text x="750.0" y="786.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">(leaderboard)</text></svg>

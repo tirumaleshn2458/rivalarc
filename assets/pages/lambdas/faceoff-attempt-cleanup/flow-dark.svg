@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Face-off attempt cleanup: flow from start to end</title><desc id="d">Invoked, read limit, select due trackers, check any are due. For each tracker: delete S3 uploads, find unfinished face-offs, delete them with related documents, mark tracker cleaned. Repeat while trackers remain, then return the summary.</desc><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern><symbol id="ic-mongo" viewBox="0 0 256 549"><path fill="#01ec64" d="M175.622 61.108C152.612 33.807 132.797 6.078 128.749.32a1.03 1.03 0 0 0-1.492 0c-4.048 5.759-23.863 33.487-46.874 60.788c-197.507 251.896 31.108 421.89 31.108 421.89l1.917 1.28c1.704 26.234 5.966 63.988 5.966 63.988h17.045s4.26-37.54 5.965-63.987l1.918-1.494c.213.214 228.828-169.78 31.32-421.677m-47.726 418.05s-10.227-8.744-12.997-13.222v-.428l12.358-274.292c0-.853 1.279-.853 1.279 0l12.357 274.292v.428c-2.77 4.478-12.997 13.223-12.997 13.223"/></symbol><symbol id="ic-s3" viewBox="0 0 256 256"><defs><linearGradient id="SVG7R6tZwZW" x1="0%" x2="100%" y1="100%" y2="0%"><stop offset="0%" stop-color="#1b660f"/><stop offset="100%" stop-color="#6cae3e"/></linearGradient></defs><path fill="url(#SVG7R6tZwZW)" d="M0 0h256v256H0z"/><path fill="#fff" d="m194.675 137.256l1.229-8.652c11.33 6.787 11.478 9.59 11.475 9.667c-.02.016-1.952 1.629-12.704-1.015m-6.218-1.728c-19.584-5.926-46.857-18.438-57.894-23.654c0-.045.013-.086.013-.131c0-4.24-3.45-7.69-7.693-7.69c-4.237 0-7.687 3.45-7.687 7.69s3.45 7.69 7.687 7.69c1.862 0 3.552-.695 4.886-1.8c12.986 6.148 40.048 18.478 59.776 24.302l-7.801 55.059q-.033.225-.032.451c0 4.848-21.463 13.754-56.532 13.754c-35.44 0-57.13-8.906-57.13-13.754q0-.22-.028-.435l-16.3-119.062c14.108 9.712 44.454 14.85 73.478 14.85c28.979 0 59.273-5.12 73.41-14.802zM48 65.528c.23-4.21 24.428-20.73 75.2-20.73c50.764 0 74.966 16.516 75.2 20.73v1.437c-2.784 9.443-34.144 19.434-75.2 19.434c-41.127 0-72.503-10.023-75.2-19.479zm156.8.07c0-11.087-31.79-27.2-81.6-27.2c-49.812 0-81.6 16.113-81.6 27.2l.3 2.414l17.754 129.676c.426 14.503 39.1 19.91 63.526 19.91c30.31 0 62.512-6.969 62.928-19.9l7.668-54.07c4.265 1.02 7.776 1.542 10.595 1.542c3.785 0 6.345-.925 7.897-2.774c1.274-1.517 1.76-3.354 1.396-5.31c-.83-4.428-6.087-9.202-16.794-15.311l7.603-53.639z"/></symbol></defs><rect width="1000" height="800" rx="16" fill="#0d1117"/><rect width="1000" height="800" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="798.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<rect x="28" y="258" width="924" height="292" rx="18" fill="none" stroke="#9198a1" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="372.0" y="247" width="236" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="490" y="262" text-anchor="middle" font-size="11.5" font-weight="600" fill="#9198a1" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" letter-spacing="0.8">LOOP OVER EACH DUE TRACKER</text>
+<rect x="96.0" y="80.0" width="40" height="64" rx="16" fill="#ff6d5a"/>
+<rect x="108.0" y="70.0" width="84" height="84" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(135.0,97.0) scale(1.25)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></g>
+<circle cx="188.0" cy="74.0" r="11" fill="#e6edf3"/>
+<text x="188.0" y="78.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0d1117">1</text>
+<text x="150" y="176.0" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Invoked</text>
+<text x="150" y="195.0" text-anchor="middle" font-size="13.5" fill="#9198a1">Schedule or manual run</text>
+<rect x="343.0" y="70.0" width="84" height="84" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(370.0,97.0) scale(1.25)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" /></g>
+<circle cx="347.0" cy="74.0" r="11" fill="#e6edf3"/>
+<text x="347.0" y="78.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0d1117">2</text>
+<text x="385" y="176.0" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Read the limit</text>
+<text x="385" y="195.0" text-anchor="middle" font-size="13.5" fill="#9198a1">Optional, default 100</text>
+<rect x="578.0" y="70.0" width="84" height="84" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<use href="#ic-mongo" x="610.2076502732241" y="91.0" width="19.584699453551913" height="42.0"/>
+<circle cx="582.0" cy="74.0" r="11" fill="#e6edf3"/>
+<text x="582.0" y="78.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0d1117">3</text>
+<circle cx="654.0" cy="78.0" r="5" fill="#9198a1"/>
+<text x="620" y="176.0" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Select due trackers</text>
+<text x="620" y="195.0" text-anchor="middle" font-size="13.5" fill="#9198a1">Flagged and past due,</text>
+<text x="620" y="210.0" text-anchor="middle" font-size="13.5" fill="#9198a1">up to the limit</text>
+<rect x="813.0" y="70.0" width="84" height="84" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g transform="translate(840.0,97.0) scale(1.25)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5" />
+  <path d="M8 3H3v5" />
+  <path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" />
+  <path d="m15 9 6-6" /></g>
+<circle cx="817.0" cy="74.0" r="11" fill="#e6edf3"/>
+<text x="817.0" y="78.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0d1117">4</text>
+<text x="855" y="54.0" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Any trackers due?</text>
+<rect x="108.0" y="342.0" width="84" height="84" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<use href="#ic-s3" x="129.0" y="363.0" width="42.0" height="42.0"/>
+<circle cx="112.0" cy="346.0" r="11" fill="#e6edf3"/>
+<text x="112.0" y="350.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0d1117">5</text>
+<circle cx="184.0" cy="350.0" r="5" fill="#f85149"/>
+<text x="150" y="448.0" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Delete the uploads</text>
+<text x="150" y="467.0" text-anchor="middle" font-size="13.5" fill="#9198a1">S3 objects on the</text>
+<text x="150" y="482.0" text-anchor="middle" font-size="13.5" fill="#9198a1">tracker</text>
+<rect x="343.0" y="342.0" width="84" height="84" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<use href="#ic-mongo" x="375.20765027322403" y="363.0" width="19.584699453551913" height="42.0"/>
+<circle cx="347.0" cy="346.0" r="11" fill="#e6edf3"/>
+<text x="347.0" y="350.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0d1117">6</text>
+<circle cx="419.0" cy="350.0" r="5" fill="#9198a1"/>
+<text x="385" y="448.0" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Find unfinished face-offs</text>
+<text x="385" y="467.0" text-anchor="middle" font-size="13.5" fill="#9198a1">Initiated, processing,</text>
+<text x="385" y="482.0" text-anchor="middle" font-size="13.5" fill="#9198a1">failed, rejected</text>
+<rect x="578.0" y="342.0" width="84" height="84" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<use href="#ic-mongo" x="610.2076502732241" y="363.0" width="19.584699453551913" height="42.0"/>
+<circle cx="582.0" cy="346.0" r="11" fill="#e6edf3"/>
+<text x="582.0" y="350.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0d1117">7</text>
+<circle cx="654.0" cy="350.0" r="5" fill="#f85149"/>
+<text x="620" y="448.0" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Delete face-offs and</text>
+<text x="620" y="466.0" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">related docs</text>
+<text x="620" y="485.0" text-anchor="middle" font-size="13.5" fill="#9198a1">Request, user,</text>
+<text x="620" y="500.0" text-anchor="middle" font-size="13.5" fill="#9198a1">tournament refs</text>
+<rect x="813.0" y="342.0" width="84" height="84" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<use href="#ic-mongo" x="845.2076502732241" y="363.0" width="19.584699453551913" height="42.0"/>
+<circle cx="817.0" cy="346.0" r="11" fill="#e6edf3"/>
+<text x="817.0" y="350.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0d1117">8</text>
+<circle cx="889.0" cy="350.0" r="5" fill="#4493f8"/>
+<text x="855" y="448.0" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Mark tracker cleaned</text>
+<text x="855" y="467.0" text-anchor="middle" font-size="13.5" fill="#9198a1">So it is not picked up</text>
+<text x="855" y="482.0" text-anchor="middle" font-size="13.5" fill="#9198a1">again</text>
+<rect x="813.0" y="608.0" width="84" height="84" rx="20" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+<g transform="translate(840.0,635.0) scale(1.25)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="m16 9-5.5 5.5L8 12" /></g>
+<circle cx="817.0" cy="612.0" r="11" fill="#e6edf3"/>
+<text x="817.0" y="616.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0d1117">9</text>
+<text x="855" y="714.0" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Return the summary</text>
+<text x="855" y="733.0" text-anchor="middle" font-size="13.5" fill="#9198a1">cleaned_jobs, deleted_objects,</text>
+<text x="855" y="748.0" text-anchor="middle" font-size="13.5" fill="#9198a1">deleted_faceoffs</text>
+<path d="M196,112 H338" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M196,384 H338" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M431,112 H573" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M431,384 H573" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M666,112 H808" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M666,384 H808" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M855,158 V232 H150 V337" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="496.0" y="221" width="48" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="520" y="236" text-anchor="middle" font-size="11.5" font-weight="600" fill="#9198a1">yes</text>
+<path d="M901,112 H976 V650 H944" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="955.0" y="169" width="42" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="976" y="184" text-anchor="middle" font-size="11.5" font-weight="600" fill="#9198a1">no</text>
+<path d="M901,384 H944 V650 H902" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M944,528 H58 V384 H103" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+<rect x="388.0" y="517" width="224" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="500" y="532" text-anchor="middle" font-size="11.5" font-weight="600" fill="#9198a1">more trackers: back to step 5</text>
+<rect x="905.0" y="585" width="78" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="944" y="600" text-anchor="middle" font-size="11.5" font-weight="600" fill="#9198a1">none left</text>
+<text x="40" y="700" font-size="11.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" letter-spacing="1.4" font-weight="700" fill="#9198a1">KEY</text>
+<circle cx="45" cy="726" r="5" fill="#9198a1"/><text x="58" y="730" font-size="13" fill="#e6edf3">Read</text>
+<circle cx="155" cy="726" r="5" fill="#4493f8"/><text x="168" y="730" font-size="13" fill="#e6edf3">Update</text>
+<circle cx="265" cy="726" r="5" fill="#f85149"/><text x="278" y="730" font-size="13" fill="#e6edf3">Delete</text>
+<rect x="40" y="748" width="30" height="18" rx="6" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="80" y="762" font-size="13" fill="#e6edf3">Decision</text>
+<rect x="170" y="748" width="30" height="18" rx="6" fill="none" stroke="#e6edf3" stroke-width="2"/>
+<text x="210" y="762" font-size="13" fill="#e6edf3">End</text>
+<path d="M262,747 h6 a9,9 0 0 1 0,18 h-6z" fill="#ff6d5a"/>
+<text x="282" y="762" font-size="13" fill="#e6edf3">Trigger</text></svg>

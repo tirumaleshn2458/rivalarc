@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 778" width="1000" height="778" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Flow: Login. POST /auth/login checks the admin → Environment. The registry holds → Users. POST /users/create seeds a test → Flows. The /flows routes create …</title><desc id="d">Flow: Login. POST /auth/login checks the admin → Environment. The registry holds → Users. POST /users/create seeds a test → Flows. The /flows routes create …</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern></defs><rect width="1000" height="778" rx="16" fill="#0d1117"/><rect width="1000" height="778" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="776.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M440.0,86.0 V132.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,204.0 V250.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,322.0 V368.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,440.0 V486.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M440.0,558.0 V604.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="404.0" y="14.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,36.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+<circle cx="408.0" cy="18.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="22.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">1</text>
+<text x="490.0" y="46.5" font-size="14.5" font-weight="650" fill="#e6edf3">Login. POST /auth/login</text>
+<text x="490.0" y="63.5" font-size="14.5" font-weight="650" fill="#e6edf3">checks the admin</text>
+<rect x="404.0" y="132.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,154.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" /></g>
+<circle cx="408.0" cy="136.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="140.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">2</text>
+<text x="490.0" y="164.5" font-size="14.5" font-weight="650" fill="#e6edf3">Environment. The</text>
+<text x="490.0" y="181.5" font-size="14.5" font-weight="650" fill="#e6edf3">registry holds</text>
+<rect x="404.0" y="250.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,272.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="m16 9-5.5 5.5L8 12" /></g>
+<circle cx="408.0" cy="254.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="258.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">3</text>
+<text x="490.0" y="274.0" font-size="14.5" font-weight="650" fill="#e6edf3">Users. POST</text>
+<text x="490.0" y="291.0" font-size="14.5" font-weight="650" fill="#e6edf3">/users/create seeds a</text>
+<text x="490.0" y="308.0" font-size="14.5" font-weight="650" fill="#e6edf3">test</text>
+<rect x="404.0" y="368.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,390.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+  <path d="m15 5 4 4" /></g>
+<circle cx="408.0" cy="372.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="376.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">4</text>
+<text x="490.0" y="400.5" font-size="14.5" font-weight="650" fill="#e6edf3">Flows. The /flows routes</text>
+<text x="490.0" y="417.5" font-size="14.5" font-weight="650" fill="#e6edf3">create</text>
+<rect x="404.0" y="486.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,508.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="m16 9-5.5 5.5L8 12" /></g>
+<circle cx="408.0" cy="490.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="494.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">5</text>
+<text x="490.0" y="518.5" font-size="14.5" font-weight="650" fill="#e6edf3">Assets, health and</text>
+<text x="490.0" y="535.5" font-size="14.5" font-weight="650" fill="#e6edf3">audit. Media</text>
+<rect x="404.0" y="604.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(426.0,626.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+  <line x1="6" x2="6.01" y1="6" y2="6" />
+  <line x1="6" x2="6.01" y1="18" y2="18" /></g>
+<circle cx="408.0" cy="608.0" r="10.5" fill="#e6edf3"/>
+<text x="408.0" y="612.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d1117">6</text>
+<text x="490.0" y="636.5" font-size="14.5" font-weight="650" fill="#e6edf3">Additional routers for</text>
+<text x="490.0" y="653.5" font-size="14.5" font-weight="650" fill="#e6edf3">notifications</text></svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 238" width="1000" height="238" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Flow: Home page presents the product → Rankings/ fetches weekly leaderboard → Showcase/ fetches top faceoffs → Legal pages are static text pages …</title><desc id="d">Flow: Home page presents the product → Rankings/ fetches weekly leaderboard → Showcase/ fetches top faceoffs → Legal pages are static text pages …</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#59636e"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#c9d1d9"/></pattern></defs><rect width="1000" height="238" rx="16" fill="#f6f8fa"/><rect width="1000" height="238" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="236.5" rx="15.5" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<path class="e" d="M176.0,104.0 H284.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M356.0,104.0 H464.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,104.0 H644.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,104.0 H824.0" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="104.0" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(126.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" /></g>
+<circle cx="108.0" cy="72.0" r="10.5" fill="#1f2328"/>
+<text x="108.0" y="76.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+<text x="140.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Home page presents</text>
+<text x="140.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">the product</text>
+<rect x="284.0" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(306.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<circle cx="288.0" cy="72.0" r="10.5" fill="#1f2328"/>
+<text x="288.0" y="76.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+<text x="320.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Rankings/ fetches</text>
+<text x="320.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">weekly leaderboard</text>
+<rect x="464.0" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(486.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" /></g>
+<circle cx="468.0" cy="72.0" r="10.5" fill="#1f2328"/>
+<text x="468.0" y="76.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+<text x="500.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Showcase/ fetches</text>
+<text x="500.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">top faceoffs</text>
+<rect x="644.0" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(666.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" /></g>
+<circle cx="648.0" cy="72.0" r="10.5" fill="#1f2328"/>
+<text x="648.0" y="76.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+<text x="680.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Legal pages are</text>
+<text x="680.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">static text pages</text>
+<rect x="824.0" y="68.0" width="72" height="72" rx="18" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(846.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#1f2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></g>
+<circle cx="828.0" cy="72.0" r="10.5" fill="#1f2328"/>
+<text x="828.0" y="76.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">5</text>
+<text x="860.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">Data files are</text>
+<text x="860.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">produced by the</text>
+<text x="860.0" y="194.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#1f2328">weekly</text></svg>
