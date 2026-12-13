@@ -42,7 +42,7 @@
 
 ## Languages
 
-Python (API, Lambdas, TestOps backend), JavaScript (mobile, web, TestOps frontend), HTML/CSS (render templates).
+Python (API, Lambdas, TestOps backend), JavaScript and TypeScript (mobile, web, TestOps dashboard), HTML and CSS (web pages, render templates), Kotlin (Android native code), Swift and Objective-C (iOS native code).
 
 ## <img src="../../assets/icons/link.svg" width="22" height="22" align="top"> Official links
 

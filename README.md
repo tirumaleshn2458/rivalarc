@@ -15,8 +15,8 @@ across a native mobile app, the web and Instagram.
 
 <a href="docs/00-overview/tech-stack.md">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/react-fastapi-python-mongo-lambda-dark.svg">
-  <img alt="Built with React Native, FastAPI, Python, MongoDB and AWS Lambda" src="assets/readme/react-fastapi-python-mongo-lambda-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/built-with-dark.svg">
+  <img alt="Languages and technologies used: Python, JavaScript, TypeScript, HTML, CSS, Kotlin, Swift, Objective-C; React Native, FastAPI, MongoDB, Redis, AWS Lambda, EventBridge, S3, CloudFront, FFmpeg, OpenCV, NudeNet, Playwright, Instagram Platform, OneSignal, Cloudflare, nginx, Docker, and more" src="assets/readme/built-with-light.svg" width="100%">
 </picture>
 </a>
 
