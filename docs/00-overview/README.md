@@ -8,7 +8,7 @@
 |---|---|
 | [Start here](start-here.md) | A guided reading order and how every page is laid out |
 | [Engineering by the numbers](engineering-by-the-numbers.md) | Measured size and scope: lines of code, routes, collections, indexes, tests, commits |
-| [Capability map](capability-map.md) | Capability map, each row linked to its evidence |
+| [Capability map](capability-map.md) | What the system covers, each row linked to its document |
 | [Tech stack, and why](tech-stack.md) | Every technology choice and the alternative it beat |
 | [Glossary](../../GLOSSARY.md) | Terms used throughout |
 | [Changelog](../../CHANGELOG.md) | Project timeline |
