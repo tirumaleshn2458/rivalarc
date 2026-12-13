@@ -7,7 +7,7 @@
 
 | Layer | Choice | Why this, not the alternative |
 |---|---|---|
-| Mobile | React Native 0.77 (Hermes), React Navigation 7, TanStack Query, Zustand | One codebase for iOS and Android, built solo. Query handles server state and Zustand the small client state (no Redux boilerplate) ([mobile app](../05-systems/mobile-app.md)) |
+| Mobile | React Native 0.77 (Hermes), React Navigation 7, TanStack Query, Zustand | One codebase for iOS and Android. Query handles server state and Zustand the small client state (no Redux boilerplate) ([mobile app](../05-systems/mobile-app.md)) |
 | Web | Static marketing, submission and publish pages | Static hosting; no SSR needed |
 | API | FastAPI on gunicorn + uvicorn workers, Python 3.12 | Async I/O for a chatty, integration-heavy API, plus the same language as the Lambdas and ML tooling ([ADR-001](../04-decisions/001-monolithic-fastapi.md)) |
 | Database | MongoDB Atlas | Document-shaped data (face-offs with embedded entries), flexible schema during pivots, transactions where needed ([ADR-002](../04-decisions/002-mongodb-atlas.md)) |

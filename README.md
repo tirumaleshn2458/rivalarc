@@ -4,7 +4,7 @@
 
 # RivalArc
 
-### How a solo engineer designed, built and ran a creator-competition platform
+### How a creator-competition platform was designed, built and run
 
 **Creators go head to head. Fans decide who wins.**
 
@@ -20,7 +20,7 @@ across a native mobile app, the web and Instagram.
 </picture>
 </a>
 
-<sub>Status: parked &nbsp;·&nbsp; Source code: not included, by design ([why](docs/04-decisions/018-docs-not-code.md)) &nbsp;·&nbsp; Docs: CC BY 4.0</sub>
+<sub>Status: parked &nbsp;·&nbsp; Source code: not included in this repository ([why](docs/04-decisions/018-docs-not-code.md)) &nbsp;·&nbsp; Docs: CC BY 4.0</sub>
 
 </div>
 
@@ -39,9 +39,9 @@ across a native mobile app, the web and Instagram.
 
 ## <img src="assets/icons/lightbulb.svg" width="22" height="22" align="top"> What this is
 
-RivalArc let creators enter weekly contests, get matched blind against someone in the same category, and win by public vote. I designed and built every part of it: the iOS and Android apps, the API, the media and moderation pipeline on AWS, and a deep Instagram integration.
+RivalArc let creators enter weekly contests, get matched blind against someone in the same category, and win by public vote. It spans the iOS and Android apps, the API, the media and moderation pipeline on AWS, and a deep Instagram integration.
 
-This repository documents **how it was engineered, and why**. It holds the reasoning, the diagrams and the failures. It holds no source code.
+This repository documents **how it was engineered, and why**. It holds the reasoning, the diagrams and the failures. It does not include source code.
 
 ## <img src="assets/icons/map.svg" width="22" height="22" align="top"> Architecture
 
@@ -112,7 +112,7 @@ There is also an [interactive connection map](assets/connection-map/index.html) 
 ## <img src="assets/icons/lock.svg" width="22" height="22" align="top"> Scope
 
 **Covered:** the backend, the seven Lambdas, the mobile app, the web pages, TestOps and the deployment setup.
-**Never included:** source code, credentials and account identifiers.
+**Never included:** credentials and account identifiers. Source code is not part of this repository.
 
 <div align="center">
 

@@ -1,0 +1,4 @@
+assets/connection-map/* linguist-documentation
+assets/** linguist-documentation
+*.html linguist-documentation
+*.svg linguist-documentation

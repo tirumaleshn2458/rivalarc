@@ -11,24 +11,33 @@ The complete feature list of RivalArc, grouped by what a person is trying to do.
 
 ```mermaid
 %%{init: {"theme":"neutral"}}%%
-flowchart LR
-  A[Enter] --> B[Match] --> C[Vote] --> D[Result] --> E[Reward and rank]
-  A --- A1[App upload]
-  A --- A2[Web wizard]
-  A --- A3[Instagram DM]
-  C --- C1[In-app vote]
-  C --- C2[Instagram poll]
-  D --- D1[Notifications]
-  E --- E1[ArcCoins]
-  E --- E2[Leaderboards]
-  S[Social layer] -.- C
-  S -.- D
-  G[Safety and moderation] -.- A
-  G -.- S
-  T[Events, tournaments, clans] -.- B
-  T -.- C
-  O[Operator tooling] -.- B
-  O -.- D
+flowchart TB
+  subgraph LOOP["Core loop"]
+    direction LR
+    A[Enter] --> B[Match] --> C[Vote] --> D[Result] --> E[Reward and rank]
+  end
+  subgraph IN["Ways to enter"]
+    direction LR
+    A1[App upload]
+    A2[Web wizard]
+    A3[Instagram DM]
+  end
+  subgraph VOTE["Ways to vote"]
+    direction LR
+    C1[In-app vote]
+    C2[Instagram poll]
+  end
+  subgraph AROUND["Around the loop"]
+    direction LR
+    S[Social layer]
+    T[Events, tournaments, clans]
+    G[Safety and moderation]
+    N[Notifications]
+    O[Operator tooling]
+  end
+  IN --> A
+  VOTE --> C
+  LOOP --> AROUND
 ```
 
 The five boxes in the top row are the core loop. Everything else either feeds that loop (ways to enter, discovery), surrounds it (social, safety) or runs it (operator tooling).
