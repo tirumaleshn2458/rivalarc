@@ -27,6 +27,8 @@ Creators go head to head in categories. Fans decide who wins.
 
 ## Supporting features
 
+The full list is on the [Features](features.md) page.
+
 Profiles and follows, comments, saved face-offs, search (users, hashtags, clans, tournaments, locations), stories (24 h), direct messages (24 h), clans, events and tournaments (multi-round brackets), ArcCoins rewards, reporting and blocking.
 
 ## Accounts

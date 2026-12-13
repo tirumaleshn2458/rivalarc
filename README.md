@@ -102,7 +102,7 @@ Every version changed what was voted on and how entries arrived. None changed th
 | <img src="assets/icons/shield-check.svg" width="20" height="20" align="top"> [Integrations and security](docs/06-integrations-security/README.md) | Instagram, auth, abuse control, privacy |
 | <img src="assets/icons/cloud.svg" width="20" height="20" align="top"> [Infrastructure and operations](docs/07-infra-ops/README.md) | Deployment, CI/CD, testing, observability, cost |
 | <img src="assets/icons/triangle-alert.svg" width="20" height="20" align="top"> [Incidents](docs/08-incidents/README.md) | 10 write-ups: cause, fix and lesson |
-| <img src="assets/icons/smartphone.svg" width="20" height="20" align="top"> [Product](docs/09-product/README.md) | Spec, evolution, lessons and open problems |
+| <img src="assets/icons/smartphone.svg" width="20" height="20" align="top"> [Product](docs/09-product/README.md) | Features, spec, evolution, lessons and open problems |
 | <img src="assets/icons/flask-conical.svg" width="20" height="20" align="top"> [Code reference](docs/10-code/README.md) | Every part of the backend, Lambdas, app and web pages: what it does, how it flows, what it uses |
 
 </details>
