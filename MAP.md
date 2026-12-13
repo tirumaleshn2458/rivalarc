@@ -92,9 +92,9 @@ flowchart LR
 |---|---|---:|---:|
 | [Changelog](CHANGELOG.md) | root Root | 6 | 546 |
 | [Glossary](GLOSSARY.md) | root Root | 10 | 775 |
-| [Engineering by the numbers](docs/00-overview/engineering-by-the-numbers.md) | 00 Overview | 11 | 819 |
-| [Skills demonstrated](docs/00-overview/skills-demonstrated.md) | 00 Overview | 4 | 596 |
-| [Tech stack, and why](docs/00-overview/tech-stack.md) | 00 Overview | 10 | 854 |
+| [Capability map](docs/00-overview/capability-map.md) | 00 Overview | 4 | 547 |
+| [Engineering by the numbers](docs/00-overview/engineering-by-the-numbers.md) | 00 Overview | 11 | 794 |
+| [Tech stack, and why](docs/00-overview/tech-stack.md) | 00 Overview | 10 | 856 |
 | [Sequence diagrams](docs/01-architecture/sequence-diagrams.md) | 01 Architecture | 9 | 976 |
 | [System architecture](docs/01-architecture/system-architecture.md) | 01 Architecture | 18 | 1016 |
 | [System design](docs/01-architecture/system-design.md) | 01 Architecture | 12 | 1155 |
@@ -111,13 +111,13 @@ flowchart LR
 | [ADR-009: Request only the scopes you can justify](docs/04-decisions/009-minimal-instagram-scopes.md) | 04 Decisions | 9 | 708 |
 | [ADR-010: A separate Facebook Login path for publishing with polls](docs/04-decisions/010-two-meta-auth-paths.md) | 04 Decisions | 8 | 420 |
 | [ADR-011: Moderation fails closed](docs/04-decisions/011-fail-closed-moderation.md) | 04 Decisions | 8 | 642 |
-| [ADR-012: A single Docker host behind nginx and Cloudflare](docs/04-decisions/012-single-docker-host.md) | 04 Decisions | 13 | 470 |
+| [ADR-012: A single Docker host behind nginx and Cloudflare](docs/04-decisions/012-single-docker-host.md) | 04 Decisions | 13 | 471 |
 | [ADR-013: Oracle Cloud migration started, then put on hold](docs/04-decisions/013-oracle-cloud-migration-on-hold.md) | 04 Decisions | 8 | 666 |
 | [ADR-014: Weekly submission cycles with blind category matching](docs/04-decisions/014-weekly-cycles-blind-matching.md) | 04 Decisions | 13 | 548 |
 | [ADR-015: Poll for live counts instead of WebSockets](docs/04-decisions/015-polling-over-websockets.md) | 04 Decisions | 13 | 430 |
 | [ADR-016: Instagram publishing as a leased, resumable state machine](docs/04-decisions/016-resumable-publish-state-machine.md) | 04 Decisions | 12 | 813 |
 | [ADR-017: Store webhooks first, process from a claimable queue](docs/04-decisions/017-store-then-process-webhooks.md) | 04 Decisions | 11 | 669 |
-| [ADR-018: Publish documentation, not source code](docs/04-decisions/018-docs-not-code.md) | 04 Decisions | 8 | 411 |
+| [ADR-018: Publish documentation, not source code](docs/04-decisions/018-docs-not-code.md) | 04 Decisions | 8 | 409 |
 | [Admin tooling](docs/05-systems/admin-tooling.md) | 05 Core systems | 11 | 830 |
 | [Analytics and usage data](docs/05-systems/analytics.md) | 05 Core systems | 7 | 665 |
 | [Caching and Redis](docs/05-systems/caching.md) | 05 Core systems | 17 | 1298 |
@@ -125,7 +125,7 @@ flowchart LR
 | [Leaderboards](docs/05-systems/leaderboard.md) | 05 Core systems | 23 | 1373 |
 | [Media pipeline: upload → compress → moderate → serve](docs/05-systems/media-pipeline.md) | 05 Core systems | 27 | 1362 |
 | [Mobile app (iOS + Android)](docs/05-systems/mobile-app.md) | 05 Core systems | 28 | 1011 |
-| [Content moderation](docs/05-systems/moderation.md) | 05 Core systems | 16 | 1188 |
+| [Content moderation](docs/05-systems/moderation.md) | 05 Core systems | 16 | 1186 |
 | [Notifications](docs/05-systems/notifications.md) | 05 Core systems | 21 | 1528 |
 | [Carousel rendering pipeline](docs/05-systems/rendering-pipeline.md) | 05 Core systems | 8 | 1245 |
 | [Scheduling and the win check](docs/05-systems/scheduling-and-win-check.md) | 05 Core systems | 31 | 1105 |
@@ -133,11 +133,11 @@ flowchart LR
 | [Tournaments](docs/05-systems/tournaments.md) | 05 Core systems | 17 | 1468 |
 | [Real-time voting](docs/05-systems/voting.md) | 05 Core systems | 31 | 948 |
 | [Web properties](docs/05-systems/web-and-marketing.md) | 05 Core systems | 17 | 1168 |
-| [Auth and security model](docs/06-integrations-security/auth-security.md) | 06 Integrations & security | 24 | 1483 |
+| [Auth and security model](docs/06-integrations-security/auth-security.md) | 06 Integrations & security | 24 | 1482 |
 | [Meta / Instagram integration guide](docs/06-integrations-security/meta-instagram-integration.md) | 06 Integrations & security | 30 | 1225 |
 | [Privacy and data handling](docs/06-integrations-security/privacy-data-handling.md) | 06 Integrations & security | 27 | 1418 |
 | [Rate limiting and abuse prevention](docs/06-integrations-security/rate-limiting-abuse.md) | 06 Integrations & security | 15 | 840 |
-| [CI/CD](docs/07-infra-ops/ci-cd.md) | 07 Infra & ops | 11 | 839 |
+| [CI/CD](docs/07-infra-ops/ci-cd.md) | 07 Infra & ops | 11 | 836 |
 | [Deployment and rollback](docs/07-infra-ops/deployment.md) | 07 Infra & ops | 19 | 1243 |
 | [Infrastructure](docs/07-infra-ops/infrastructure.md) | 07 Infra & ops | 20 | 559 |
 | [Observability](docs/07-infra-ops/observability.md) | 07 Infra & ops | 13 | 1268 |
@@ -155,10 +155,10 @@ flowchart LR
 | [010: Results decided but never notified](docs/08-incidents/010-lost-result-notifications.md) | 08 Incidents | 5 | 458 |
 | [Engineering lessons](docs/09-product/engineering-lessons.md) | 09 Product | 20 | 917 |
 | [Features](docs/09-product/features.md) | 09 Product | 28 | 2796 |
-| [Post-mortem](docs/09-product/post-mortem.md) | 09 Product | 10 | 822 |
+| [Post-mortem](docs/09-product/post-mortem.md) | 09 Product | 10 | 821 |
 | [Product evolution](docs/09-product/product-evolution.md) | 09 Product | 8 | 763 |
 | [Product spec](docs/09-product/product-spec.md) | 09 Product | 12 | 897 |
-| [Roadmap and open problems](docs/09-product/roadmap-and-open-problems.md) | 09 Product | 11 | 987 |
+| [Roadmap and open problems](docs/09-product/roadmap-and-open-problems.md) | 09 Product | 11 | 986 |
 | [User flows and design](docs/09-product/user-flows-and-design.md) | 09 Product | 12 | 695 |
 | [Backend: application bootstrap and connection clients](docs/10-code/backend/app-bootstrap.md) | 10 Code reference | 14 | 1389 |
 | [Backend: authentication, sessions and tokens](docs/10-code/backend/authentication.md) | 10 Code reference | 18 | 1996 |

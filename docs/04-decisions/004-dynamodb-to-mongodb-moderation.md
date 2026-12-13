@@ -42,7 +42,7 @@ Moderation runs **asynchronously** in the media pipeline, and a face-off cannot 
 **Positive**
 - One source of truth; moderation transitions happen alongside the face-off's own state transitions.
 - No cross-store join; no cross-store partial failure.
-- Creation became asynchronous, with an honest "processing" state in the UI.
+- Creation became asynchronous, with an explicit "processing" state in the UI.
 
 **Negative**
 - Gave up DynamoDB's pay-per-request pricing for that table (negligible at this scale).

@@ -2,7 +2,7 @@
 
 <!-- nav:start -->
 [Home](../../README.md) › [00 Overview](README.md) › Engineering by the numbers
-[Skills demonstrated](skills-demonstrated.md) →
+← [Capability map](capability-map.md)  ·  [Tech stack, and why](tech-stack.md) →
 <!-- nav:end -->
 
 Measured directly from the in-scope source trees (comments and blank lines included; `node_modules`, build output, generated files and older or experimental folders excluded). These are counts, not estimates. The generated inventories under [code reference](../10-code/README.md) are the source for route, collection, index and dependency counts.
@@ -69,11 +69,11 @@ Each of these is a real subsystem with its own failure modes. Most products ship
 12. **Events and tournaments**: multi-round brackets built on the same face-off engine.
 13. **Infra and delivery**: Docker, Compose profiles, nginx, Cloudflare, container-image Lambdas, deployment scripts.
 
-## <img src="../../assets/icons/lightbulb.svg" width="22" height="22" align="top"> Why the numbers matter
+## <img src="../../assets/icons/lightbulb.svg" width="22" height="22" align="top"> Reading the numbers
 
-Line counts aren't quality. What they show is **breadth with depth**: one engineer owning the data model, the API, the async infrastructure, the ML-adjacent media work, two external platform integrations, the mobile app, the web pages, a developer tool and the operations, then writing down the failures. The incident write-ups and decision records in this repository are the evidence that the system was understood, not just assembled: every one of them describes a bug that only appears when you operate the thing.
+Line counts are not a quality measure. They show the size and spread of the system: the data model, the API, the async infrastructure, the media work, two external platform integrations, the mobile app, the web pages, a developer tool and operations. The incident write-ups and decision records describe how the system behaved in operation.
 
-See [skills demonstrated](skills-demonstrated.md) for the capability map, and [engineering lessons](../09-product/engineering-lessons.md) for what it taught.
+See the [capability map](capability-map.md) and [engineering lessons](../09-product/engineering-lessons.md) for what it taught.
 
 <!-- related:start -->
 ---
@@ -96,7 +96,7 @@ See [skills demonstrated](skills-demonstrated.md) for the capability map, and [e
 - [Post-mortem](../09-product/post-mortem.md)
 
 **Overview**
-- [Skills demonstrated](skills-demonstrated.md)
+- [Capability map](capability-map.md)
 - [Tech stack, and why](tech-stack.md)
 - [Changelog](../../CHANGELOG.md)
 

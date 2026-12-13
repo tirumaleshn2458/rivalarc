@@ -62,7 +62,7 @@ Absence of evidence is not evidence of absence.
 |---|---|---|
 | Fail open (treat errors as safe) | Never blocks a creator | Unreviewed media could go public; it is the original defect |
 | Fail closed with a single "rejected" outcome | Safe | Tells creators their content was bad when infrastructure failed |
-| **Three outcomes: safe, unsafe, error** | Safe, honest, retryable | Callers must handle a third case |
+| **Three outcomes: safe, unsafe, error** | Safe, explicit, retryable | Callers must handle a third case |
 
 ## Where the guarantee is enforced
 

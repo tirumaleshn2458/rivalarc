@@ -27,7 +27,7 @@ This doc covers *why* the system is shaped the way it is: the constraints, the d
 
 | Constraint | Consequence |
 |---|---|
-| One engineer building everything, mobile through cloud | Monolithic API, managed database, no Kubernetes, scripts over platforms |
+| A small team building everything, mobile through cloud | Monolithic API, managed database, no Kubernetes, scripts over platforms |
 | Very spiky, mostly idle traffic | Heavy and time-based work went to Lambda, which costs nothing when idle |
 | User-generated video | Uploads go direct to S3, compression and moderation are async, and nothing is visible before moderation passes |
 | Instagram as both identity and distribution | Two separate Meta auth paths, webhooks, quotas, signed URLs that expire, and write-once poll attachments |
@@ -79,14 +79,14 @@ Tunables live in versioned JSON config files: token lifetimes, rate limits, cate
 
 | Chosen | Over | Because | Cost |
 |---|---|---|---|
-| Monolithic FastAPI | Microservices | One person, one deploy, shared models | Big route surface; legacy endpoints accumulated |
+| Monolithic FastAPI | Microservices | A small team, one deploy, shared models | Big route surface; legacy endpoints accumulated |
 | MongoDB | Postgres | Evolving document shapes (face-off `entry_details` keyed by username) | Had to hand-roll constraints with indexes; dotted keys caused a real bug |
 | Lambda for async | Celery workers on the host | Zero idle cost; isolates FFmpeg/Chromium memory | Cold starts; container images; 15-minute ceiling drove the lease design |
 | EventBridge one-shot schedules | A polling cron | Exact-time execution per face-off | One schedule object per face-off to manage |
 | Polling for live counts | WebSockets | Simpler infrastructure; counts are not latency-critical | Counts refresh on fetch, not instantly |
 | Single Docker host | Container orchestration | Cost and simplicity at this scale | Vertical scaling only; host is a single point of failure |
 
-## <img src="../../assets/icons/scale.svg" width="22" height="22" align="top"> Where the design is weakest (honest list)
+## <img src="../../assets/icons/scale.svg" width="22" height="22" align="top"> Where the design is weakest
 
 - **Username as foreign key.** Most collections reference users by `username` rather than an immutable id. Renames and dotted usernames are therefore fragile. See [incident 001](../08-incidents/001-dotted-usernames.md).
 - **Legacy surface.** Several generations of endpoints (v1/v2, events v1/v2) still coexist.

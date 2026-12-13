@@ -136,7 +136,7 @@ Cloudflare in front, an nginx reverse proxy, the app bound to `127.0.0.1` by def
 | Under-age signup | Age gate |
 | Impersonation | Reserved words, separate creator accounts |
 
-## <img src="../../assets/icons/triangle-alert.svg" width="22" height="22" align="top"> Known gaps (honest)
+## <img src="../../assets/icons/triangle-alert.svg" width="22" height="22" align="top"> Known gaps
 
 | Gap | Risk | Fix |
 |---|---|---|

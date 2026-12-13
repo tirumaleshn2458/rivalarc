@@ -39,7 +39,7 @@ Rules followed while writing it:
 - Every claim was **checked against the code**.
 - Secrets and identifiers were **excluded**: no keys, bucket names, account ids, hostnames or tokens.
 - Anything unverified is **left out** instead of guessed.
-- Known weaknesses are documented as honestly as strengths.
+- Known weaknesses are documented alongside strengths.
 
 ## <img src="../../assets/icons/workflow.svg" width="22" height="22" align="top"> Consequences
 
@@ -71,7 +71,7 @@ Every historical secret has been rotated and the repository history has been aud
 - [TestOps: backend (internal admin API)](../10-code/testops/backend.md)
 
 **Overview**
+- [Capability map](../00-overview/capability-map.md)
 - [Engineering by the numbers](../00-overview/engineering-by-the-numbers.md)
-- [Skills demonstrated](../00-overview/skills-demonstrated.md)
 
 <!-- related:end -->

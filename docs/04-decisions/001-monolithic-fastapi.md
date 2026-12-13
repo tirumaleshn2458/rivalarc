@@ -18,11 +18,11 @@
 
 ## <img src="../../assets/icons/lightbulb.svg" width="22" height="22" align="top"> Context
 
-One engineer was shipping a mobile app, a backend and the cloud infrastructure at the same time. The domains (auth, face-offs, voting, social graph, search, events, Instagram, admin) are tightly coupled through two core models: the **user** and the **face-off**. Almost every request touches both.
+A small team was shipping a mobile app, a backend and the cloud infrastructure at the same time. The domains (auth, face-offs, voting, social graph, search, events, Instagram, admin) are tightly coupled through two core models: the **user** and the **face-off**. Almost every request touches both.
 
 ## <img src="../../assets/icons/scale.svg" width="22" height="22" align="top"> Decision drivers
 
-- **Cognitive load.** One person has to be able to hold the whole system in their head.
+- **Cognitive load.** The team has to be able to hold the whole system in their heads.
 - **Deploy speed.** A fix should reach production in minutes, with one command.
 - **Shared state.** One database client, one rate limiter, one set of auth dependencies.
 - **Reversibility.** Early product direction was uncertain; the architecture shouldn't punish a pivot.
@@ -62,7 +62,7 @@ The backend began as **Flask**. Flask-era dependencies (`flask-jwt-extended`, `f
 ## Revisit when
 
 - Sustained load saturates one host, or
-- A second engineer joins and needs hard ownership boundaries, at which point the cleanest seams (media, scheduling, Instagram) are already separate.
+- More engineers join and need hard ownership boundaries, at which point the cleanest seams (media, scheduling, Instagram) are already separate.
 
 <!-- related:start -->
 ---

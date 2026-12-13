@@ -125,7 +125,7 @@ Usernames as keys, mobile refresh tokens in AsyncStorage, security headers not w
 - [Roadmap and open problems](roadmap-and-open-problems.md)
 
 **Overview**
+- [Capability map](../00-overview/capability-map.md)
 - [Engineering by the numbers](../00-overview/engineering-by-the-numbers.md)
-- [Skills demonstrated](../00-overview/skills-demonstrated.md)
 
 <!-- related:end -->

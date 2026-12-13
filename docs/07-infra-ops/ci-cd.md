@@ -28,7 +28,7 @@ There was **no hosted CI/CD pipeline**: no workflow files, no build server. Qual
 
 Deploys were manual (`deploy up`), and rollback was one command.
 
-## <img src="../../assets/icons/circle-check.svg" width="22" height="22" align="top"> Gates implemented as tests (the clever part)
+## <img src="../../assets/icons/circle-check.svg" width="22" height="22" align="top"> Gates implemented as tests
 
 Because there was no pipeline to enforce rules, the rules were written as tests that run in any pytest invocation:
 

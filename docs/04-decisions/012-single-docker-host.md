@@ -18,7 +18,7 @@
 
 ## <img src="../../assets/icons/lightbulb.svg" width="22" height="22" align="top"> Context
 
-Low, spiky traffic. Kubernetes or ECS would have been mostly overhead for one engineer and one service.
+Low, spiky traffic. Kubernetes or ECS would have been mostly overhead for a small team and one service.
 
 ## Options
 

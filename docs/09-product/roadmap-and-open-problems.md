@@ -5,7 +5,7 @@
 ← [Product spec](product-spec.md)  ·  [User flows and design](user-flows-and-design.md) →
 <!-- nav:end -->
 
-RivalArc is **parked**. This is the honest list of what would come next, why, and what is still unsolved. Items come from three sources: the product's open questions, gaps recorded in each system's own document, and bugs that were fixed with a known follow-up.
+RivalArc is **parked**. This is the list of what would come next, why, and what is still unsolved. Items come from three sources: the product's open questions, gaps recorded in each system's own document, and bugs that were fixed with a known follow-up.
 
 ## <img src="../../assets/icons/map.svg" width="22" height="22" align="top"> At a glance
 

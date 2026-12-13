@@ -2,7 +2,7 @@
 
 <!-- nav:start -->
 [Home](../../README.md) › [00 Overview](README.md) › Tech stack, and why
-← [Skills demonstrated](skills-demonstrated.md)
+← [Engineering by the numbers](engineering-by-the-numbers.md)
 <!-- nav:end -->
 
 | Layer | Choice | Why this, not the alternative |
@@ -105,7 +105,7 @@ Main technologies and services named on this page. For every Python and npm pack
 - [Dependency inventory](../10-code/reference/dependencies.md)
 
 **Overview**
+- [Capability map](capability-map.md)
 - [Engineering by the numbers](engineering-by-the-numbers.md)
-- [Skills demonstrated](skills-demonstrated.md)
 
 <!-- related:end -->

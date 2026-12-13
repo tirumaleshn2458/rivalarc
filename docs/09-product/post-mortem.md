@@ -44,7 +44,7 @@ The system was designed to be correct under concurrency, failure and retries, an
 | Overload contained | Configurable limits, fail-closed limiter on the anonymous surface | [rate limiting](../06-integrations-security/rate-limiting-abuse.md) |
 The scale of what was built is measured in [engineering by the numbers](../00-overview/engineering-by-the-numbers.md).
 
-## What the build proved technically
+## What the build showed technically
 
 1. **A monolith plus serverless workers is enough** for this problem shape. Request-path work stayed in one deployable; heavy, time-based and failure-prone work moved to functions ([ADR-001](../04-decisions/001-monolithic-fastapi.md), [ADR-003](../04-decisions/003-lambda-for-async-work.md)).
 2. **Idempotency is a design input, not a patch.** Every asynchronous path got a key, a terminal state and a safe retry ([engineering lessons](engineering-lessons.md)).
@@ -63,7 +63,7 @@ These are engineering consequences of the cold-start lesson, not a story:
 
 ## What carries forward
 
-The reusable parts are the patterns, not the product: idempotent job design, three-outcome safety checks, resumable workflows, a snapshot-and-publish pipeline, token rotation with replay detection, safe account deletion, and a documented approach to incidents and decisions. The [skills map](../00-overview/skills-demonstrated.md) ties each to its evidence.
+The reusable parts are the patterns, not the product: idempotent job design, three-outcome safety checks, resumable workflows, a snapshot-and-publish pipeline, token rotation with replay detection, safe account deletion, and a documented approach to incidents and decisions. The [skills map](../00-overview/capability-map.md) ties each to its evidence.
 
 <!-- related:start -->
 ---

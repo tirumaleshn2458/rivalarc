@@ -84,7 +84,7 @@ Moderation errors map to a retryable failure with a machine code, the upload att
 ### Scratch space and resource hygiene
 Every job works in a **scratch directory object** that is removed on exit, so a warm Lambda container never accumulates user media. Extracted frames, reports and temporary copies all live there.
 
-## <img src="../../assets/icons/sliders-horizontal.svg" width="22" height="22" align="top"> Operational limits and honest gaps
+## <img src="../../assets/icons/sliders-horizontal.svg" width="22" height="22" align="top"> Operational limits and gaps
 
 - **Automated, not human, at first pass.** The model has false positives and false negatives, which is why every unsafe verdict is reviewable.
 - **Frame sampling can miss very brief content** between samples. Doubling the sampling rate reduced this; it can't eliminate it.
@@ -99,7 +99,7 @@ Every job works in a **scratch directory object** that is removed on exit, so a 
 |---|---|
 | Detector not loaded, media undecodable, frame rate zero, detector exception | `ModerationUnavailable`, so the verdict is `error`, never `safe` and never `unsafe` |
 | Duplicate processing of an unsafe item | The review record is upserted, the entry update is conditional, and the notification has a dedupe key |
-Limits and gaps are listed above under "Operational limits and honest gaps".
+Limits and gaps are listed above under "Operational limits and gaps".
 
 <!-- related:start -->
 ---
