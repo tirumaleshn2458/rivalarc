@@ -40,7 +40,7 @@ flowchart TB
   LOOP --> AROUND
 ```
 
-The five boxes in the top row are the core loop. Everything else either feeds that loop (ways to enter, discovery), surrounds it (social, safety) or runs it (operator tooling).
+The middle block is the core loop. Ways to enter and ways to vote feed it from above. Social, events, safety, notifications and operator tooling surround it.
 
 ## <img src="../../assets/icons/workflow.svg" width="22" height="22" align="top"> 1. Core competition
 
