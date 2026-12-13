@@ -161,6 +161,9 @@ Moderation outcomes and creation results use the same dedupe-keyed notification 
 - [006: Undecodable videos passed moderation (fail-open)](../08-incidents/006-moderation-fail-open.md)
 - [007: Upload jobs stuck in "processing" forever](../08-incidents/007-stuck-job-trackers.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 **Code reference**
 - [Backend: face-offs, votes, comments, messages, stories and content retrieval](../10-code/backend/core-faceoffs-interactions-stories.md)
 - [Backend: cycle submission package (weekly entries)](../10-code/backend/cycle-submission-package.md)

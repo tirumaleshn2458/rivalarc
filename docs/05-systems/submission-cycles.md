@@ -127,6 +127,7 @@ Duo face-off, `creator_username: rivalarc`, the category as `featured_hashtag`, 
 - [Web properties](web-and-marketing.md)
 
 **Product**
+- [Features](../09-product/features.md)
 - [Product evolution](../09-product/product-evolution.md)
 - [Product spec](../09-product/product-spec.md)
 

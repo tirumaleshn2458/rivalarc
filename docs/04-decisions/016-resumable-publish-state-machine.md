@@ -122,6 +122,9 @@ Several host accounts or much higher publishing volume make per-account serialis
 **Incidents**
 - [009: A retry created duplicate leaderboard snapshots](../08-incidents/009-duplicate-leaderboard-snapshots.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 **Code reference**
 - [Backend: Instagram publishing and DM entry intake](../10-code/backend/instagram-publish.md)
 - [Lambda: compress, validate and render (media and Instagram posts)](../10-code/lambdas/compress-validation.md)

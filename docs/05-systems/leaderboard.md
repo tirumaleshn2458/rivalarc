@@ -134,6 +134,9 @@ build weekly + overall + categories
 **Incidents**
 - [009: A retry created duplicate leaderboard snapshots](../08-incidents/009-duplicate-leaderboard-snapshots.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 **Code reference**
 - [Backend: base routes (profile, search, settings, notifications, leaderboard)](../10-code/backend/base-routes.md)
 - [Backend: Instagram publishing and DM entry intake](../10-code/backend/instagram-publish.md)

@@ -138,6 +138,9 @@ Notification text can contain usernames and face-off context, so it is **bounded
 **Incidents**
 - [010: Results decided but never notified](../08-incidents/010-lost-result-notifications.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 **Code reference**
 - [Backend: base routes (profile, search, settings, notifications, leaderboard)](../10-code/backend/base-routes.md)
 - [Backend: face-offs, votes, comments, messages, stories and content retrieval](../10-code/backend/core-faceoffs-interactions-stories.md)

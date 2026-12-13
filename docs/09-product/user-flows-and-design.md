@@ -83,6 +83,7 @@ Deactivate (reversible) or delete (grace period, then irreversible). While in an
 - [004: ~750 ms UI freeze opening the face-off viewer](../08-incidents/004-faceoff-viewer-freeze.md)
 
 **Product**
+- [Features](features.md)
 - [Product evolution](product-evolution.md)
 - [Product spec](product-spec.md)
 

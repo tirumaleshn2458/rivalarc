@@ -2,45 +2,25 @@
 
 <!-- nav:start -->
 [Home](../../README.md) › [09 Product](README.md) › Features
-[Product spec](product-spec.md) →
+← [Engineering lessons](engineering-lessons.md)  ·  [Post-mortem](post-mortem.md) →
 <!-- nav:end -->
 
-The complete feature list of RivalArc, grouped by what a person is trying to do. Each row says what the feature does, who uses it, and where to read how it works. The wording follows the other documents in this set: nothing here is described that those documents do not already state, and things that were not traced are marked as such.
+## <img src="../../assets/icons/lightbulb.svg" width="22" height="22" align="top"> Purpose
 
-## <img src="../../assets/icons/map.svg" width="22" height="22" align="top"> Feature map
+One place to see everything RivalArc does, without reading every system page first. Each feature is listed once, grouped by what a person is trying to do, with a link to the page that explains how it works. Use it to find the right deep-dive, or to judge the breadth of the product at a glance.
 
-```mermaid
-%%{init: {"theme":"neutral"}}%%
-flowchart TB
-  subgraph LOOP["Core loop"]
-    direction LR
-    A[Enter] --> B[Match] --> C[Vote] --> D[Result] --> E[Reward and rank]
-  end
-  subgraph IN["Ways to enter"]
-    direction LR
-    A1[App upload]
-    A2[Web wizard]
-    A3[Instagram DM]
-  end
-  subgraph VOTE["Ways to vote"]
-    direction LR
-    C1[In-app vote]
-    C2[Instagram poll]
-  end
-  subgraph AROUND["Around the loop"]
-    direction LR
-    S[Social layer]
-    T[Events, tournaments, clans]
-    G[Safety and moderation]
-    N[Notifications]
-    O[Operator tooling]
-  end
-  IN --> A
-  VOTE --> C
-  LOOP --> AROUND
-```
+## <img src="../../assets/icons/map.svg" width="22" height="22" align="top"> At a glance
 
-The middle block is the core loop. Ways to enter and ways to vote feed it from above. Social, events, safety, notifications and operator tooling surround it.
+**The core loop and what feeds it**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/pages/09-product/features/ataglanc-1-dark.svg">
+  <img alt="Diagram: App upload, Web wizard and Instagram DM → Enter a face-off → Blind match → Vote in app or Instagram poll → Scheduled win check → Winner or draw → Notifications, Leaderboards, ArcCoins" src="../../assets/pages/09-product/features/ataglanc-1-light.svg" width="100%">
+</picture>
+
+Everything else either feeds this loop (ways to enter, discovery), surrounds it (social, safety, events and clans) or runs it (operator tooling).
+
+**Evidence.** This list is drawn from the [product spec](product-spec.md), the [core systems pages](../05-systems/README.md), the [route logic pages](../10-code/routes/voting-and-social.md) and the [route index](../10-code/reference/route-index.md). Anything not found there is not listed.
 
 ## <img src="../../assets/icons/workflow.svg" width="22" height="22" align="top"> 1. Core competition
 
@@ -200,15 +180,42 @@ Each award creates a redeem record with a 30-day window, and a scheduled job exp
 ---
 ## Related documents
 
-**Product**
-- [Product spec](product-spec.md)
-- [User flows and design](user-flows-and-design.md)
-- [Product evolution](product-evolution.md)
+**Architecture and data**
+- [API reference](../03-api/api-reference.md)
+
+**Decisions**
+- [ADR-006: Vote totals are derived, never incremented](../04-decisions/006-derived-vote-totals.md)
+- [ADR-008: Creator accounts are permanently separate](../04-decisions/008-creator-accounts-separate.md)
+- [ADR-011: Moderation fails closed](../04-decisions/011-fail-closed-moderation.md)
+- [ADR-014: Weekly submission cycles with blind category matching](../04-decisions/014-weekly-cycles-blind-matching.md)
+- [ADR-016: Instagram publishing as a leased, resumable state machine](../04-decisions/016-resumable-publish-state-machine.md)
+- [ADR-017: Store webhooks first, process from a claimable queue](../04-decisions/017-store-then-process-webhooks.md)
 
 **Core systems**
-- [Core systems index](../05-systems/README.md)
+- [Admin tooling](../05-systems/admin-tooling.md)
+- [Analytics and usage data](../05-systems/analytics.md)
+- [Caching and Redis](../05-systems/caching.md)
+- [Instagram DM entry intake](../05-systems/dm-entry-intake.md)
+- [Leaderboards](../05-systems/leaderboard.md)
+- [Media pipeline: upload → compress → moderate → serve](../05-systems/media-pipeline.md)
+- [Mobile app (iOS + Android)](../05-systems/mobile-app.md)
+- [Content moderation](../05-systems/moderation.md)
+- [Notifications](../05-systems/notifications.md)
+- [Scheduling and the win check](../05-systems/scheduling-and-win-check.md)
+- [Weekly submission cycles and blind matching](../05-systems/submission-cycles.md)
+- [Tournaments](../05-systems/tournaments.md)
+- [Real-time voting](../05-systems/voting.md)
+- [Web properties](../05-systems/web-and-marketing.md)
 
-**Reference**
-- [Route index](../10-code/reference/route-index.md)
-- [API reference](../03-api/api-reference.md)
+**Integrations and security**
+- [Auth and security model](../06-integrations-security/auth-security.md)
+- [Meta / Instagram integration guide](../06-integrations-security/meta-instagram-integration.md)
+- [Privacy and data handling](../06-integrations-security/privacy-data-handling.md)
+- [Rate limiting and abuse prevention](../06-integrations-security/rate-limiting-abuse.md)
+
+**Product**
+- [Product evolution](product-evolution.md)
+- [Product spec](product-spec.md)
+- [User flows and design](user-flows-and-design.md)
+
 <!-- related:end -->

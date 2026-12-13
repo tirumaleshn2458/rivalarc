@@ -127,6 +127,7 @@ The API allows the production web origins plus local development ports, matched 
 - [Deployment and rollback](../07-infra-ops/deployment.md)
 
 **Product**
+- [Features](../09-product/features.md)
 - [Product spec](../09-product/product-spec.md)
 - [User flows and design](../09-product/user-flows-and-design.md)
 

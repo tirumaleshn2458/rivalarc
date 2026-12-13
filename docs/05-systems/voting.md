@@ -115,6 +115,7 @@ For Instagram-voted face-offs, the app shows an alert or in-app browser that sen
 - [010: Results decided but never notified](../08-incidents/010-lost-result-notifications.md)
 
 **Product**
+- [Features](../09-product/features.md)
 - [Product spec](../09-product/product-spec.md)
 
 **Code reference**

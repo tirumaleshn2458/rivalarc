@@ -107,6 +107,7 @@ Each event is traced step by step (`awaiting_media`, `awaiting_category`, `await
 - [008: A new DM inherited a finished session's category](../08-incidents/008-dm-session-inheritance.md)
 
 **Product**
+- [Features](../09-product/features.md)
 - [User flows and design](../09-product/user-flows-and-design.md)
 
 **Code reference**

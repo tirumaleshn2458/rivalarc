@@ -74,6 +74,7 @@ Never silently. A merge flow would require a verified, two-sided proof of owners
 - [Privacy and data handling](../06-integrations-security/privacy-data-handling.md)
 
 **Product**
+- [Features](../09-product/features.md)
 - [User flows and design](../09-product/user-flows-and-design.md)
 
 **Code reference**

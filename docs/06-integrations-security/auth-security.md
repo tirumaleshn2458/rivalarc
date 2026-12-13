@@ -171,6 +171,7 @@ Cloudflare in front, an nginx reverse proxy, the app bound to `127.0.0.1` by def
 - [Rate limiting and abuse prevention](rate-limiting-abuse.md)
 
 **Product**
+- [Features](../09-product/features.md)
 - [Roadmap and open problems](../09-product/roadmap-and-open-problems.md)
 
 **Code reference**

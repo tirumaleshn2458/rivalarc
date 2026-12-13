@@ -125,6 +125,7 @@ For Instagram-voted face-offs, the win check reads the poll's option counts from
 - [009: A retry created duplicate leaderboard snapshots](../08-incidents/009-duplicate-leaderboard-snapshots.md)
 
 **Product**
+- [Features](../09-product/features.md)
 - [Product spec](../09-product/product-spec.md)
 
 **Code reference**

@@ -111,6 +111,7 @@ Known gap: tokens are kept in AsyncStorage (general app storage) rather than the
 
 **Product**
 - [Engineering lessons](../09-product/engineering-lessons.md)
+- [Features](../09-product/features.md)
 - [Roadmap and open problems](../09-product/roadmap-and-open-problems.md)
 - [User flows and design](../09-product/user-flows-and-design.md)
 

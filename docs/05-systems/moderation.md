@@ -126,6 +126,7 @@ Limits and gaps are listed above under "Operational limits and honest gaps".
 - [006: Undecodable videos passed moderation (fail-open)](../08-incidents/006-moderation-fail-open.md)
 
 **Product**
+- [Features](../09-product/features.md)
 - [Product spec](../09-product/product-spec.md)
 
 **Code reference**

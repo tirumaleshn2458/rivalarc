@@ -469,6 +469,9 @@ Step-by-step logic, inputs, outputs and error codes for the routes with real beh
 - [Meta / Instagram integration guide](../06-integrations-security/meta-instagram-integration.md)
 - [Rate limiting and abuse prevention](../06-integrations-security/rate-limiting-abuse.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 **Code reference**
 - [Backend: base routes (profile, search, settings, notifications, leaderboard)](../10-code/backend/base-routes.md)
 - [Backend: face-offs, votes, comments, messages, stories and content retrieval](../10-code/backend/core-faceoffs-interactions-stories.md)

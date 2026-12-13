@@ -96,4 +96,7 @@ A developer-only tool: admin login with a session cookie, an environment registr
 **Infrastructure and operations**
 - [Observability](../07-infra-ops/observability.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 <!-- related:end -->

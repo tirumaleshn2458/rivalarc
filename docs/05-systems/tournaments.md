@@ -156,6 +156,9 @@ Each one is the same lesson as [incident 007](../08-incidents/007-stuck-job-trac
 - [Weekly submission cycles and blind matching](submission-cycles.md)
 - [Real-time voting](voting.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 **Code reference**
 - [Backend: competition events and tournaments](../10-code/backend/events.md)
 - [Backend: scheduling helpers (EventBridge Scheduler clients)](../10-code/backend/scheduled-tasks.md)

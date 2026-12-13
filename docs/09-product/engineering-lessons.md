@@ -2,7 +2,7 @@
 
 <!-- nav:start -->
 [Home](../../README.md) › [09 Product](README.md) › Engineering lessons
-[Post-mortem](post-mortem.md) →
+[Features](features.md) →
 <!-- nav:end -->
 
 Technical lessons only; product lessons live in the [post-mortem](post-mortem.md). Each lesson names the evidence in this repository so it can be checked.

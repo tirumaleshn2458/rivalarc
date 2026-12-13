@@ -90,6 +90,7 @@ A hot face-off makes the recount too slow. Move to an asynchronous rebuild or an
 
 **Product**
 - [Engineering lessons](../09-product/engineering-lessons.md)
+- [Features](../09-product/features.md)
 
 **Code reference**
 - [Backend: base routes (profile, search, settings, notifications, leaderboard)](../10-code/backend/base-routes.md)

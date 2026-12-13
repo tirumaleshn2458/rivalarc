@@ -81,4 +81,7 @@ Settings come from the observability configuration file ([configuration files](.
 - [Observability](../07-infra-ops/observability.md)
 - [Scaling and cost](../07-infra-ops/scaling-and-cost.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 <!-- related:end -->

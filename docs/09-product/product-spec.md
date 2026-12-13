@@ -113,6 +113,7 @@ Deactivate (reversible), or delete with a grace period of up to 30 days, after w
 - [Meta / Instagram integration guide](../06-integrations-security/meta-instagram-integration.md)
 
 **Product**
+- [Features](features.md)
 - [Post-mortem](post-mortem.md)
 - [Product evolution](product-evolution.md)
 - [User flows and design](user-flows-and-design.md)

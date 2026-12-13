@@ -125,6 +125,7 @@ The commit history supports the broad timeline in the [changelog](../../CHANGELO
 - [Weekly submission cycles and blind matching](../05-systems/submission-cycles.md)
 
 **Product**
+- [Features](features.md)
 - [Post-mortem](post-mortem.md)
 - [Product spec](product-spec.md)
 - [Roadmap and open problems](roadmap-and-open-problems.md)

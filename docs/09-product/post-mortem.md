@@ -2,7 +2,7 @@
 
 <!-- nav:start -->
 [Home](../../README.md) › [09 Product](README.md) › Post-mortem
-← [Engineering lessons](engineering-lessons.md)  ·  [Product evolution](product-evolution.md) →
+← [Features](features.md)  ·  [Product evolution](product-evolution.md) →
 <!-- nav:end -->
 
 ## <img src="../../assets/icons/map.svg" width="22" height="22" align="top"> At a glance

@@ -99,6 +99,9 @@ Event volume makes a sweep too slow or too costly, at which point a managed queu
 **Incidents**
 - [008: A new DM inherited a finished session's category](../08-incidents/008-dm-session-inheritance.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 **Code reference**
 - [Backend: Instagram publishing and DM entry intake](../10-code/backend/instagram-publish.md)
 - [Lambda: notification outbox replay](../10-code/lambdas/notification-outbox-replay.md)

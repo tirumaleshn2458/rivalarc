@@ -96,6 +96,9 @@ A second detector (text, audio or violence) is added. The same three-outcome con
 **Incidents**
 - [006: Undecodable videos passed moderation (fail-open)](../08-incidents/006-moderation-fail-open.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 **Code reference**
 - [Lambda: compress, validate and render (media and Instagram posts)](../10-code/lambdas/compress-validation.md)
 

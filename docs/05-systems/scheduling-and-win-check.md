@@ -126,6 +126,9 @@ Awards create a redeem record with a 30-day window, and a scheduled job expires 
 - [009: A retry created duplicate leaderboard snapshots](../08-incidents/009-duplicate-leaderboard-snapshots.md)
 - [010: Results decided but never notified](../08-incidents/010-lost-result-notifications.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 **Code reference**
 - [Backend: face-offs, votes, comments, messages, stories and content retrieval](../10-code/backend/core-faceoffs-interactions-stories.md)
 - [Backend: cycle submission package (weekly entries)](../10-code/backend/cycle-submission-package.md)

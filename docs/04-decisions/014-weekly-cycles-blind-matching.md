@@ -71,6 +71,7 @@ Demand justifies choosing opponents (skill or audience-based pairing), or cycles
 - [Tournaments](../05-systems/tournaments.md)
 
 **Product**
+- [Features](../09-product/features.md)
 - [Post-mortem](../09-product/post-mortem.md)
 - [Product evolution](../09-product/product-evolution.md)
 - [Product spec](../09-product/product-spec.md)

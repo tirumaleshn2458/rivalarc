@@ -88,6 +88,9 @@ Abuse protection is layered: a **central rate-limit policy** on the main API and
 **Infrastructure and operations**
 - [Infrastructure](../07-infra-ops/infrastructure.md)
 
+**Product**
+- [Features](../09-product/features.md)
+
 **Code reference**
 - [Backend: application bootstrap and connection clients](../10-code/backend/app-bootstrap.md)
 - [Backend: authentication, sessions and tokens](../10-code/backend/authentication.md)
