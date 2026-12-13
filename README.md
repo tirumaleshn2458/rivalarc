@@ -39,9 +39,9 @@ across a native mobile app, the web and Instagram.
 
 ## <img src="assets/icons/lightbulb.svg" width="22" height="22" align="top"> What this is
 
-RivalArc let creators enter weekly contests, get matched blind against someone in the same category, and win by public vote. It spans the iOS and Android apps, the API, the media and moderation pipeline on AWS, and a deep Instagram integration.
+RivalArc let creators enter weekly contests, get matched blind against someone in the same category, and win by public vote. It spans the iOS and Android apps, the API, the media and moderation pipeline on AWS, and an Instagram integration.
 
-This repository documents **how it was engineered, and why**. It holds the reasoning, the diagrams and the failures. It does not include source code.
+This repository documents **how it was engineered, and why**. It holds the reasoning, the diagrams and the failures. It does not include source code. For what the product does, start with the [feature list](docs/09-product/features.md).
 
 ## <img src="assets/icons/map.svg" width="22" height="22" align="top"> Architecture
 
@@ -54,18 +54,18 @@ This repository documents **how it was engineered, and why**. It holds the reaso
 
 One FastAPI service does the request work. Everything slow or time-based moves to Lambdas, so a media job or a result decision never blocks a request. Read more: [system architecture](docs/01-architecture/system-architecture.md) · [system design](docs/01-architecture/system-design.md) · [sequence diagrams](docs/01-architecture/sequence-diagrams.md).
 
-## <img src="assets/icons/graduation-cap.svg" width="22" height="22" align="top"> What makes it well engineered
+## <img src="assets/icons/graduation-cap.svg" width="22" height="22" align="top"> Key engineering problems
 
 | &nbsp;&nbsp;&nbsp; | The problem | How it was solved | Read |
 |---|---|---|---|
-| <img src="assets/icons/trophy.svg" width="20" height="20" align="top"> | Votes people can trust | One vote per voter per face-off, enforced by a unique index. Totals are derived from raw votes, never accumulated. The win check recounts from source. | [Voting](docs/05-systems/voting.md) · [ADR-006](docs/04-decisions/006-derived-vote-totals.md) |
-| <img src="assets/icons/git-merge.svg" width="20" height="20" align="top"> | Fair, blind matching | Entries grouped by category and media type, never paired with themselves, claimed in two phases, with stale-claim recovery. | [Submission cycles](docs/05-systems/submission-cycles.md) |
-| <img src="assets/icons/clock.svg" width="20" height="20" align="top"> | Results at the right second | One-shot EventBridge schedules, upserted by name, with idempotent handlers. | [Scheduling](docs/05-systems/scheduling-and-win-check.md) |
-| <img src="assets/icons/shield-check.svg" width="20" height="20" align="top"> | Moderation that cannot fail open | Three outcomes: safe, unsafe, could not evaluate. "Could not evaluate" never publishes. | [Moderation](docs/05-systems/moderation.md) · [ADR-011](docs/04-decisions/011-fail-closed-moderation.md) |
-| <img src="assets/icons/send.svg" width="20" height="20" align="top"> | Posting to Instagram without duplicates | A leased, resumable state machine that recovers the media id and verifies the poll. | [ADR-016](docs/04-decisions/016-resumable-publish-state-machine.md) |
-| <img src="assets/icons/message-square.svg" width="20" height="20" align="top"> | Entering by direct message | A webhook-driven conversation state machine that turns a DM into a validated entry. | [DM intake](docs/05-systems/dm-entry-intake.md) |
-| <img src="assets/icons/key-round.svg" width="20" height="20" align="top"> | Sessions that survive theft | Short-lived access tokens, rotating refresh tokens with reuse detection, per-device sessions and a token blocklist. | [Auth and security](docs/06-integrations-security/auth-security.md) |
-| <img src="assets/icons/triangle-alert.svg" width="20" height="20" align="top"> | Being honest about limits | Known weaknesses and the incidents that taught the lessons are written down, not hidden. | [Incidents](docs/08-incidents/README.md) · [Open problems](docs/09-product/roadmap-and-open-problems.md) |
+| <img src="assets/icons/trophy.svg" width="20" height="20" align="top"> | Vote counting | One vote per voter per face-off, enforced by a unique index. Totals are derived from raw votes, never accumulated. The win check recounts from source. | [Voting](docs/05-systems/voting.md) · [ADR-006](docs/04-decisions/006-derived-vote-totals.md) |
+| <img src="assets/icons/git-merge.svg" width="20" height="20" align="top"> | Blind matching | Entries grouped by category and media type, never paired with themselves, claimed in two phases, with stale-claim recovery. | [Submission cycles](docs/05-systems/submission-cycles.md) |
+| <img src="assets/icons/clock.svg" width="20" height="20" align="top"> | Timed results | One-shot EventBridge schedules, upserted by name, with idempotent handlers. | [Scheduling](docs/05-systems/scheduling-and-win-check.md) |
+| <img src="assets/icons/shield-check.svg" width="20" height="20" align="top"> | Moderation when the check fails | Three outcomes: safe, unsafe, could not evaluate. "Could not evaluate" never publishes. | [Moderation](docs/05-systems/moderation.md) · [ADR-011](docs/04-decisions/011-fail-closed-moderation.md) |
+| <img src="assets/icons/send.svg" width="20" height="20" align="top"> | Instagram publishing | A leased, resumable state machine that recovers the media id and verifies the poll. | [ADR-016](docs/04-decisions/016-resumable-publish-state-machine.md) |
+| <img src="assets/icons/message-square.svg" width="20" height="20" align="top"> | Entry by direct message | A webhook-driven conversation state machine that turns a DM into a validated entry. | [DM intake](docs/05-systems/dm-entry-intake.md) |
+| <img src="assets/icons/key-round.svg" width="20" height="20" align="top"> | Session security | Short-lived access tokens, rotating refresh tokens with reuse detection, per-device sessions and a token blocklist. | [Auth and security](docs/06-integrations-security/auth-security.md) |
+| <img src="assets/icons/triangle-alert.svg" width="20" height="20" align="top"> | Known limits | Known weaknesses and the incidents behind the lessons are documented. | [Incidents](docs/08-incidents/README.md) · [Open problems](docs/09-product/roadmap-and-open-problems.md) |
 
 ## <img src="assets/icons/clock.svg" width="22" height="22" align="top"> How the product evolved
 
@@ -82,7 +82,8 @@ Every version changed what was voted on and how entries arrived. None changed th
 
 | If you want to | Read, in this order |
 |---|---|
-| <img src="assets/icons/eye.svg" width="20" height="20" align="top"> **Judge the engineering in ten minutes** | [Engineering by the numbers](docs/00-overview/engineering-by-the-numbers.md) → the table above → [Post-mortem](docs/09-product/post-mortem.md) |
+| <img src="assets/icons/eye.svg" width="20" height="20" align="top"> **Get an overview in ten minutes** | [Engineering by the numbers](docs/00-overview/engineering-by-the-numbers.md) → the table above → [Post-mortem](docs/09-product/post-mortem.md) |
+| <img src="assets/icons/smartphone.svg" width="20" height="20" align="top"> **See what it does** | [Features](docs/09-product/features.md) → [Product spec](docs/09-product/product-spec.md) → [User flows](docs/09-product/user-flows-and-design.md) |
 | <img src="assets/icons/layers.svg" width="20" height="20" align="top"> **Understand the design** | [System architecture](docs/01-architecture/system-architecture.md) → [Core systems](docs/05-systems/README.md) → [Decisions](docs/04-decisions/README.md) |
 | <img src="assets/icons/rocket.svg" width="20" height="20" align="top"> **Build something similar** | [Start here](docs/00-overview/start-here.md) → [Journeys](docs/01-architecture/sequence-diagrams.md) → [Incidents](docs/08-incidents/README.md) → [Engineering lessons](docs/09-product/engineering-lessons.md) |
 | <img src="assets/icons/list-checks.svg" width="20" height="20" align="top"> **Look up a detail** | [Documentation map](MAP.md) → [API reference](docs/03-api/api-reference.md) → [Code reference](docs/10-code/README.md) → [Glossary](GLOSSARY.md) |
@@ -94,7 +95,7 @@ Every version changed what was voted on and how entries arrived. None changed th
 
 | Section | What you will find |
 |---|---|
-| <img src="assets/icons/lightbulb.svg" width="20" height="20" align="top"> [Overview](docs/00-overview/README.md) | Numbers, skills shown, the tech stack and why |
+| <img src="assets/icons/lightbulb.svg" width="20" height="20" align="top"> [Overview](docs/00-overview/README.md) | Numbers and the tech stack, with reasons |
 | <img src="assets/icons/map.svg" width="20" height="20" align="top"> [Architecture](docs/01-architecture/README.md) | The system, the design and the key sequences |
 | <img src="assets/icons/database.svg" width="20" height="20" align="top"> [Data](docs/02-data/README.md) and <img src="assets/icons/list-checks.svg" width="20" height="20" align="top"> [API](docs/03-api/README.md) | The data model and every route group |
 | <img src="assets/icons/scale.svg" width="20" height="20" align="top"> [Decisions](docs/04-decisions/README.md) | 18 decision records with the alternatives weighed |
@@ -118,8 +119,7 @@ There is also an [interactive connection map](assets/connection-map/index.html) 
 
 ---
 
-**Tirumalesh Nagothi** · Full Stack AI Engineer<br/>
-Design, backend, mobile, infrastructure and integrations.
+Documentation by **Tirumalesh Nagothi**
 
 <sub>Documentation licensed under [CC BY 4.0](LICENSE) · [Map](MAP.md) · [Style](STYLE.md) · Technology logos belong to their owners and appear only to show what was used.</sub>
 

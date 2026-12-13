@@ -16,7 +16,7 @@
 
 ## Summary
 
-RivalArc was built as a complete, production-grade system: iOS and Android apps, a FastAPI backend, a serverless processing layer, automated moderation, an Instagram integration, an Instagram publish dashboard, and a competition-events feature. It did not find organic demand, and the project is parked.
+RivalArc was built as a complete system: iOS and Android apps, a FastAPI backend, a serverless processing layer, automated moderation, an Instagram integration, an Instagram publish dashboard, and a competition-events feature. It did not find organic demand, and the project is parked.
 
 The reason is **one product problem, not an engineering one: a two-sided cold start**. A contest product needs creators and voters at the same moment, and neither side has a reason to arrive first. The engineering held up. What follows separates the two clearly, then records what the build produced.
 
