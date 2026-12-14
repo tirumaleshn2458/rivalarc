@@ -11,7 +11,7 @@
 Weekly submission cycles · blind category matching · live fan voting<br/>
 across a native mobile app, the web and Instagram.
 
-**Don't worry, this is not a vibe-coded app.** 😂
+**Don't worry, not a vibe-coded app** 😂
 
 <br/>
 
