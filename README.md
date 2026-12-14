@@ -8,8 +8,8 @@
 
 **Creators go head to head. Fans decide who wins.**
 
-Weekly submission cycles · blind category matching · live fan voting<br/>
-across a native mobile app, the web and Instagram.
+Enter from the app, the web or an Instagram DM, or through events and clans<br/>
+Weekly cycles · blind category matching · live fan voting
 
 **Don't worry, not a vibe-coded app** 😂
 
