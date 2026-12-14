@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 682" width="1000" height="682" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Ways to compete: weekly cycle, direct challenge, event and tournament, clan. Each leads into a face-off, a fan vote and a result.</title><desc id="d">Four ways to compete lead into the same face-off, vote and result</desc><style>@keyframes flow{to{stroke-dashoffset:-14}}@keyframes flowd{to{stroke-dashoffset:-8}}.e{stroke-dasharray:8 6;animation:flow 1s linear infinite}.e.d{stroke-dasharray:2 6;animation:flowd 1s linear infinite}@media (prefers-reduced-motion:reduce){.e{animation:none}}</style><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#9198a1"/></marker><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2a313a"/></pattern></defs><rect width="1000" height="682" rx="16" fill="#0d1117"/><rect width="1000" height="682" rx="16" fill="url(#grid)"/><rect x="0.75" y="0.75" width="998.5" height="680.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<path class="e" d="M176.0,104.0 H284.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M356.0,104.0 H410.0 V326.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M176.0,252.0 H202.0 V326.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M176.0,400.0 H202.0 V326.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M176.0,548.0 H202.0 V326.0 H464.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M536.0,326.0 H644.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<path class="e" d="M716.0,326.0 H824.0" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="104.0" y="68.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(126.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v3" />
+  <path d="M16 2v3" />
+  <rect x="3" y="3" width="18" height="18" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M8 13h.01" />
+  <path d="M12 13h.01" />
+  <path d="M16 13h.01" />
+  <path d="M8 17h.01" />
+  <path d="M12 17h.01" />
+  <path d="M16 17h.01" /></g>
+<text x="140.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Weekly cycle: app,</text>
+<text x="140.0" y="177.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">web or Instagram DM</text>
+<rect x="104.0" y="216.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(126.0,238.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3" />
+  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+  <path d="m21 3 1 11h-2" />
+  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+  <path d="M3 4h8" /></g>
+<text x="140.0" y="308.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Direct challenge:</text>
+<text x="140.0" y="325.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">invite or open</text>
+<rect x="104.0" y="364.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(126.0,386.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1" />
+  <rect x="2" y="16" width="6" height="6" rx="1" />
+  <rect x="9" y="2" width="6" height="6" rx="1" />
+  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+  <path d="M12 12V8" /></g>
+<text x="140.0" y="456.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Event and</text>
+<text x="140.0" y="473.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">tournament rounds</text>
+<rect x="104.0" y="512.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(126.0,534.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" /></g>
+<text x="140.0" y="604.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Clan entry</text>
+<rect x="284.0" y="68.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(306.0,90.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3" />
+  <circle cx="6" cy="6" r="3" />
+  <path d="M6 21V9a9 9 0 0 0 9 9" /></g>
+<text x="320.0" y="160.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Blind match</text>
+<rect x="464.0" y="290.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(486.0,312.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m13 19 6-6" />
+  <path d="M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5" />
+  <path d="m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586" />
+  <path d="m16 16 4 4" />
+  <path d="m19 21 2-2" />
+  <path d="m5 14 4 4" />
+  <path d="m5 21-2-2" />
+  <path d="M7.5 16.5 4 20" /></g>
+<text x="500.0" y="382.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Face-off</text>
+<rect x="644.0" y="290.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(666.0,312.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="m16 9-5.5 5.5L8 12" /></g>
+<text x="680.0" y="382.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Fans vote in the</text>
+<text x="680.0" y="399.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">app or on Instagram</text>
+<rect x="824.0" y="290.0" width="72" height="72" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g transform="translate(846.0,312.0) scale(1.1666666666666667)" fill="none" stroke="#e6edf3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+  <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+  <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+  <path d="M4 22h16" />
+  <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+  <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></g>
+<text x="860.0" y="382.0" text-anchor="middle" font-size="14.5" font-weight="650" fill="#e6edf3">Winner or draw</text></svg>

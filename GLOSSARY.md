@@ -22,6 +22,9 @@
 | **DM intake** | Entering a cycle by sending media and a category to the host Instagram account by DM |
 | **Publish run** | One leased, resumable execution of the Instagram publishing state machine |
 | **Outbox** | Durable record of notifications to deliver, replayed if delivery fails |
+| **Direct challenge** | A face-off a user creates themselves, either by invitation or as an open challenge |
+| **Invite** | A direct challenge that names up to 20 opponents |
+| **Open challenge** | A direct challenge any user can answer |
 | **Tournament / event** | Multi-round bracket built from face-offs |
 | **Clan** | A group of users that competes and ranks together |
 

@@ -8,8 +8,8 @@
 
 **Creators go head to head. Fans decide who wins.**
 
-Enter from the app, the web or an Instagram DM, or through events and clans<br/>
-Weekly cycles · blind category matching · live fan voting
+Weekly cycles · direct challenges · events and tournaments · clans<br/>
+Blind category matching · live fan voting across the app, the web and Instagram
 
 **Don't worry, not a vibe-coded app** 😂
 
@@ -41,9 +41,25 @@ Weekly cycles · blind category matching · live fan voting
 
 ## <img src="assets/icons/lightbulb.svg" width="22" height="22" align="top"> What this is
 
-RivalArc let creators enter weekly contests, get matched blind against someone in the same category, and win by public vote. It spans the iOS and Android apps, the API, the media and moderation pipeline on AWS, and an Instagram integration.
+RivalArc let creators compete in head-to-head face-offs and win by public vote. People could enter a weekly cycle and be matched blind against someone in the same category, challenge a specific person or anyone who answered, or compete in events, tournaments and clans. It spans the iOS and Android apps, the API, the media and moderation pipeline on AWS, and an Instagram integration.
 
 This repository documents **how it was engineered, and why**. It holds the reasoning, the diagrams and the failures. It does not include source code. For what the product does, start with the [feature list](docs/09-product/features.md).
+
+## <img src="assets/icons/trophy.svg" width="22" height="22" align="top"> Ways to compete
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/modes-dark.svg">
+  <img alt="Four ways to compete lead into the same face-off, fan vote and result: weekly cycle with blind matching, direct challenge, event and tournament rounds, and clan entry." src="assets/readme/modes-light.svg" width="100%">
+</picture>
+
+| Mode | How it works | Read |
+|---|---|---|
+| **Weekly cycle** | One entry per category per cycle, sent from the app, the web wizard (pick an Instagram post) or an Instagram DM. When the window closes, entries are paired blind within each category and media type. | [Submission cycles](docs/05-systems/submission-cycles.md) |
+| **Direct challenge** | A user creates the face-off. In invite mode they name up to 20 opponents; an open challenge can be answered by anyone. Others join by accepting an invite or entering against a named opponent. | [Face-off creation](docs/10-code/routes/faceoff-upload-and-creation.md) |
+| **Events and tournaments** | A host creates an event, optionally with a tournament: an entry window, then rounds of face-offs until a final. Hosts can add entries for people who consented; everyone else enters once. | [Tournaments](docs/05-systems/tournaments.md) |
+| **Clans** | Groups of users who compete and rank together, with their own entries, banner and tournaments. | [Features](docs/09-product/features.md) |
+
+In every mode, fans vote in the app, on a native Instagram poll, or both, and the result is decided by the same scheduled win check. The full list of features is in the [feature catalog](docs/09-product/features.md).
 
 ## <img src="assets/icons/map.svg" width="22" height="22" align="top"> Architecture
 

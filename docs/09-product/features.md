@@ -18,6 +18,13 @@ One place to see everything RivalArc does, without reading every system page fir
   <img alt="Diagram: App upload, Web wizard and Instagram DM → Enter a face-off → Blind match → Vote in app or Instagram poll → Scheduled win check → Winner or draw → Notifications, Leaderboards, ArcCoins" src="../../assets/pages/09-product/features/ataglanc-1-light.svg" width="100%">
 </picture>
 
+**Ways to compete**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/pages/09-product/features/modes-1-dark.svg">
+  <img alt="Diagram: weekly cycle with blind matching, direct challenge, event and tournament rounds, and clan entry all lead into a face-off, a fan vote and a winner or draw" src="../../assets/pages/09-product/features/modes-1-light.svg" width="100%">
+</picture>
+
 Everything else either feeds this loop (ways to enter, discovery), surrounds it (social, safety, events and clans) or runs it (operator tooling).
 
 **Evidence.** This list is drawn from the [product spec](product-spec.md), the [core systems pages](../05-systems/README.md), the [route logic pages](../10-code/routes/voting-and-social.md) and the [route index](../10-code/reference/route-index.md). Anything not found there is not listed.
@@ -34,6 +41,18 @@ Everything else either feeds this loop (ways to enter, discovery), surrounds it 
 | **Upload** | Pick media, validate size and duration, upload in the background straight to storage with progress, then submit. Failures are retryable and never phrased as an accusation. | Users | [User flows](user-flows-and-design.md), [Media pipeline](../05-systems/media-pipeline.md) |
 | **Camera and trimming** | In-app camera capture and on-device video trimming before upload. | Users | [Mobile app](../05-systems/mobile-app.md) |
 | **Media preparation** | Videos are compressed to about 8 MB at most 720 px wide; Instagram carousel video is capped at 60 seconds. | System | [Media pipeline](../05-systems/media-pipeline.md), [Rendering pipeline](../05-systems/rendering-pipeline.md) |
+
+### Competition modes
+
+| Mode | Variants | How a face-off starts |
+|---|---|---|
+| **Weekly cycle** | Entry from the app, the web wizard or an Instagram DM | Entries are paired blind when the window closes ([submission cycles](../05-systems/submission-cycles.md)) |
+| **Direct challenge** | **Invite** (name up to 20 opponents) or **open challenge** (anyone can answer) | The creator makes the face-off; others accept an invite (`join`) or enter against a named opponent (`face-entry`) ([face-off creation](../10-code/routes/faceoff-upload-and-creation.md)) |
+| **Event** | Host entries (up to 5 per entry) | A host creates an event and adds entries for people who consented ([events](../10-code/routes/events-and-tournament-entries.md)) |
+| **Tournament** | Attached to an event, with an entry window and a media type; an entry-privacy setting exists | Rounds of face-offs advance until a final; one entry per person per tournament, odd entrants get a bye ([tournaments](../05-systems/tournaments.md)) |
+| **Clan** | Clan entries and clan tournaments | A clan entry route finishes a face-off for the clan (see Clans under the social layer below) |
+
+Voting is independent of the mode: in the app, on an Instagram poll, or both. A face-off is a duo by default; the data model also allows group formats of up to 5 entries.
 
 ## <img src="../../assets/icons/circle-check.svg" width="22" height="22" align="top"> 2. Voting
 
@@ -82,6 +101,8 @@ Each award creates a redeem record with a 30-day window, and a scheduled job exp
 | **Web submission wizard** | Log in with Instagram, see recent posts, pick one, choose a category, confirm, then follow an entry status page. One-time handoff codes keep tokens out of URLs. | Creators | [Web properties](../05-systems/web-and-marketing.md), [Submission wizard](../10-code/web/submission-wizard.md) |
 | **Instagram DM entry** | A creator sends a direct message to the host account to enter. Each selected entrant is later DMed the live face-off link, with a ledger so no reply is sent twice. | Creators | [Instagram DM entry intake](../05-systems/dm-entry-intake.md) |
 | **Native upload in the weekly flow** | The Compete tab hosts the weekly cycle in two forms: web-style Instagram entries and a native gallery upload. | Creators | [Mobile screens](../10-code/mobile/screens.md) |
+| **Direct challenge** | Create an invite challenge (name up to 20 opponents) or an open challenge; accept an invite to join; or enter against a named opponent. | Users | [Face-off upload and creation](../10-code/routes/faceoff-upload-and-creation.md) |
+| **Tournament entry** | Enter a tournament event while its entry window is open. One entry per person, and the media type must match the tournament. | Users | [Events and tournament entries](../10-code/routes/events-and-tournament-entries.md) |
 | **Event and clan entries** | Entry routes finish a face-off for an event or a clan. | Users | [Events and tournament entries](../10-code/routes/events-and-tournament-entries.md) |
 
 ## <img src="../../assets/icons/users.svg" width="22" height="22" align="top"> 5. Social layer

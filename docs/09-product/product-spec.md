@@ -11,11 +11,25 @@ Creators go head to head in categories. Fans decide who wins.
 
 ## Core mechanic
 
+The weekly cycle is the main loop. Other [modes](#modes) start a face-off in a different way but share the voting and result steps.
+
 **Weekly submission cycles, blind category matching, real-time fan voting.**
 1. **Submit.** During the open window, a creator submits one entry per category (dance, singing, art, meme, edits), from the app, the web wizard (pick an Instagram post), or by DMing the host account.
 2. **Match.** When the window closes, entries are paired blind within each category and media type. Nobody chooses their opponent, and nobody is matched against themselves.
 3. **Vote.** Each face-off stays live for 7 days. Fans vote in the app, on a native Instagram poll on the @rivalarc carousel, or both. Votes can be switched or withdrawn until the deadline.
 4. **Result.** Shortly after the deadline the result is decided from the raw votes. Entrants and voters are notified, stats update, winners can earn ArcCoins, and leaderboards update.
+
+## Modes
+
+| Mode | How it works |
+|---|---|
+| **Weekly cycle** | One entry per category per cycle, from the app, the web wizard or an Instagram DM. Paired blind when the window closes. |
+| **Direct challenge** | A user creates a face-off: **invite** (name up to 20 opponents) or **open challenge** (anyone can answer). Others accept an invite or enter against a named opponent. |
+| **Event** | A host creates an event and can add entries (up to 5 each) for people who consented. |
+| **Tournament** | Attached to an event: an entry window, then rounds of face-offs until a final. One entry per person; odd entrants get a bye. |
+| **Clan** | A group of users with its own banner, members, entries and tournaments. |
+
+Voting works the same in every mode: in the app, on an Instagram poll, or both. See [Features](features.md) for each variant.
 
 ## Surfaces
 
